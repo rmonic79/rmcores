@@ -22,13 +22,16 @@ def descrizione_automatica():
     come <core>_YYYYMMDD[_N].rbf.
     """
     import re
-    cores_dir = os.path.join(ROOT, "_Arcade", "cores")
     voci = []
-    if os.path.isdir(cores_dir):
+    for cores_dir in (os.path.join(ROOT, "_Arcade", "cores"),
+                      os.path.join(ROOT, "_Console"), os.path.join(ROOT, "_Computer")):
+        if not os.path.isdir(cores_dir):
+            continue
         for f in sorted(os.listdir(cores_dir)):
             m = re.match(r"(.+?)_(\d{4})(\d{2})(\d{2})(?:_\d+)?\.rbf$", f)
             if m:
                 voci.append("%s %s-%s-%s" % (m.group(1), m.group(2), m.group(3), m.group(4)))
+    voci.sort()
     if voci:
         return ", ".join(voci)
     return time.strftime("aggiornamento %d/%m/%Y")
