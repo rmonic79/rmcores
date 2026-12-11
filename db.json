@@ -1,5 +1,5 @@
 {
- "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/2d09c505fb06cd05142fb7e36f5bc6c394744d07/",
+ "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/6862b9d533ff3bda273f75fb8ead6e9d1c47963b/",
  "db_id": "rmonic79/rmcores",
  "files": {
   "MiSTer_FmTowns": {
@@ -1085,9 +1085,9 @@
     "rmboogiewings_core"
    ]
   },
-  "_Arcade/cores/rmDarius_20261107.rbf": {
-   "hash": "38212fa79709ab19cd0149e7fc0ae411",
-   "size": 4270796,
+  "_Arcade/cores/rmDarius_20261211.rbf": {
+   "hash": "750fd629b8f284e7f04357028b7ddd03",
+   "size": 4161992,
    "tags": [
     0,
     1,
@@ -1411,6 +1411,6 @@
   "taitoasuka": 23,
   "tattooassassins": 25
  },
- "timestamp": 1796634360,
+ "timestamp": 1796996656,
  "v": 1
 }
