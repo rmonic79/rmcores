@@ -1,5 +1,5 @@
 {
- "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/6862b9d533ff3bda273f75fb8ead6e9d1c47963b/",
+ "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/0f479807ebe60a18ee1ddcb7addbcd5a8e6bf073/",
  "db_id": "rmonic79/rmcores",
  "files": {
   "MiSTer_FmTowns": {
@@ -8,8 +8,8 @@
    "tags": [
     1,
     7,
-    29,
-    30
+    31,
+    32
    ]
   },
   "Scripts/fmtowns_boot_rom.sh": {
@@ -18,8 +18,8 @@
    "tags": [
     1,
     7,
-    29,
-    30
+    31,
+    32
    ]
   },
   "_Arcade/_rmCores/_alternatives/_Darius/rm Darius (Japan).mra": {
@@ -102,8 +102,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Asuka & Asuka/rm Asuka & Asuka (Japan, rev 1).mra": {
@@ -114,8 +114,56 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Japan rev A).mra": {
+   "hash": "18353ee9cb2c01adaa9e012a43c15c21",
+   "size": 3451,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    20,
+    21
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Japan).mra": {
+   "hash": "9f45075578c56a38f17f507cc0ef8e6d",
+   "size": 3124,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    20,
+    21
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Korea).mra": {
+   "hash": "8e70a9aa0b8b34267a641b1b2552e8ca",
+   "size": 3214,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    20,
+    21
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (US).mra": {
+   "hash": "6ca30fb1fcdbd71f8c8d7d0ed3487378",
+   "size": 3133,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (US, rev 1).mra": {
@@ -126,8 +174,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World).mra": {
@@ -138,8 +186,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World, prototype, newer).mra": {
@@ -150,8 +198,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World, prototype, older).mra": {
@@ -162,8 +210,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Jigoku Meguri (Japan).mra": {
@@ -174,8 +222,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Jigoku Meguri (Japan, rev 1).mra": {
@@ -186,8 +234,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Boogie Wings/rm Boogie Wings (Asia v1.5, 92.12.07).mra": {
@@ -246,8 +294,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Germany, oldest).mra": {
@@ -258,8 +306,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Germany, version 1).mra": {
@@ -270,8 +318,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Italy).mra": {
@@ -282,8 +330,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, oldest).mra": {
@@ -294,8 +342,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, version 1).mra": {
@@ -306,8 +354,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, version 2).mra": {
@@ -318,8 +366,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Prototype).mra": {
@@ -330,8 +378,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Spain, oldest).mra": {
@@ -342,8 +390,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Spain, version 1).mra": {
@@ -354,8 +402,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (US, version 1).mra": {
@@ -366,8 +414,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (US, version 2).mra": {
@@ -378,8 +426,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (World) LINK MASTER.mra": {
@@ -390,8 +438,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (World) LINK SLAVE.mra": {
@@ -402,8 +450,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cosmo Police Galivan/rm Cosmo Police Galivan (12-11-1985).mra": {
@@ -678,8 +726,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Olympic Soccer '92 (set 2).mra": {
@@ -690,8 +738,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Olympic Soccer '92 (set 3).mra": {
@@ -702,8 +750,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Seibu Cup Soccer (set 2).mra": {
@@ -714,8 +762,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Seibu Cup Soccer (set 3).mra": {
@@ -726,8 +774,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Turbo Force/rm Turbo Force (US, set 1).mra": {
@@ -774,8 +822,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm U.N. Defense Force - Earth Joker/rm U.N. Defense Force - Earth Joker (US-Japan, set 2).mra": {
@@ -786,8 +834,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm U.N. Defense Force - Earth Joker/rm U.N. Defense Force - Earth Joker (US-Japan, set 3).mra": {
@@ -798,8 +846,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar/rm Ufo Robo Dangar (12-1-1986).mra": {
@@ -857,8 +905,19 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
+   ]
+  },
+  "_Arcade/_rmCores/rm Blood Bros (World).mra": {
+   "hash": "fa60fb839256e7fc4c3d3488ca075fa2",
+   "size": 4016,
+   "tags": [
+    0,
+    1,
+    2,
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/rm Bonze Adventure (World, rev 1).mra": {
@@ -868,8 +927,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Boogie Wings (Euro v1.5, 92.12.07).mra": {
@@ -890,8 +949,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Cosmo Police Galivan (12-26-1985).mra": {
@@ -903,6 +962,17 @@
     2,
     12,
     13
+   ]
+  },
+  "_Arcade/_rmCores/rm D-Con.mra": {
+   "hash": "aaf4e0cb04631ca2107de8f7779a11a5",
+   "size": 4310,
+   "tags": [
+    0,
+    1,
+    2,
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/rm Darius (World).mra": {
@@ -934,8 +1004,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Karate Blazers (World, set 1).mra": {
@@ -956,8 +1026,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Maze of Flott (Japan).mra": {
@@ -967,8 +1037,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Night Slashers (Korea Rev 1.3, DE-0397-0 PCB).mra": {
@@ -1015,9 +1085,31 @@
     19
    ]
   },
+  "_Arcade/_rmCores/rm SD Gundam Psycho Salamander no Kyoui.mra": {
+   "hash": "b79cc3dadf474a48619a779315f46866",
+   "size": 4082,
+   "tags": [
+    0,
+    1,
+    2,
+    20,
+    21
+   ]
+  },
   "_Arcade/_rmCores/rm Seibu Cup Soccer (set 1).mra": {
    "hash": "fd35dea56c7e2d109d331f57ac6d7b98",
    "size": 4741,
+   "tags": [
+    0,
+    1,
+    2,
+    22,
+    23
+   ]
+  },
+  "_Arcade/_rmCores/rm Sky Smasher.mra": {
+   "hash": "1683c30afa9af6843a565fc6530f1e14",
+   "size": 4427,
    "tags": [
     0,
     1,
@@ -1033,8 +1125,8 @@
     0,
     1,
     2,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/rm Turbo Force (World, set 1).mra": {
@@ -1055,8 +1147,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Ufo Robo Dangar (4-09-1987).mra": {
@@ -1160,6 +1252,21 @@
     "rmraiden_core"
    ]
   },
+  "_Arcade/cores/rmSeibuBloodBros_20261216.rbf": {
+   "hash": "baa01c25c09ace5cbf15bcf1db8580b8",
+   "size": 3679252,
+   "tags": [
+    0,
+    1,
+    3,
+    4,
+    20,
+    21
+   ],
+   "tangle": [
+    "rmseibubloodbros_core"
+   ]
+  },
   "_Arcade/cores/rmSeibuCupSoccer_20260910.rbf": {
    "hash": "e3415ef81b94158c8381f08a2d977d14",
    "size": 4326616,
@@ -1168,8 +1275,8 @@
     1,
     3,
     4,
-    20,
-    21
+    22,
+    23
    ],
    "tangle": [
     "rmseibucupsoccer_core"
@@ -1183,8 +1290,8 @@
     1,
     3,
     4,
-    22,
-    23
+    24,
+    25
    ],
    "tangle": [
     "rmtaitoasuka_core"
@@ -1198,8 +1305,8 @@
     1,
     3,
     4,
-    24,
-    25
+    26,
+    27
    ],
    "tangle": [
     "rmtattooassassins_core"
@@ -1212,8 +1319,8 @@
     1,
     3,
     7,
-    29,
-    30
+    31,
+    32
    ],
    "tangle": [
     "rmfmtownsiimx_core"
@@ -1226,9 +1333,9 @@
     1,
     3,
     6,
-    26,
-    27,
-    28
+    28,
+    29,
+    30
    ],
    "tangle": [
     "rmneogeo_core"
@@ -1273,6 +1380,12 @@
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Asuka & Asuka": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Blood Bros": {
    "tags": [
     0,
     1
@@ -1384,33 +1497,35 @@
   "computer": 7,
   "computercores": 7,
   "console": 6,
-  "consolecd": 28,
+  "consolecd": 30,
   "consolecores": 6,
   "cores": 3,
   "darius": 11,
-  "fmtownsiimx": 30,
+  "fmtownsiimx": 32,
   "galivan": 13,
   "mra": 2,
-  "neogeo": 27,
+  "neogeo": 29,
   "nightslashers": 15,
   "powerspikes": 17,
   "raiden": 19,
   "rmboogiewings": 8,
   "rmcores": 1,
   "rmdarius": 10,
-  "rmfmtownsiimx": 29,
+  "rmfmtownsiimx": 31,
   "rmgalivan": 12,
-  "rmneogeo": 26,
+  "rmneogeo": 28,
   "rmnightslashers": 14,
   "rmpowerspikes": 16,
   "rmraiden": 18,
-  "rmseibucupsoccer": 20,
-  "rmtaitoasuka": 22,
-  "rmtattooassassins": 24,
-  "seibucupsoccer": 21,
-  "taitoasuka": 23,
-  "tattooassassins": 25
+  "rmseibubloodbros": 20,
+  "rmseibucupsoccer": 22,
+  "rmtaitoasuka": 24,
+  "rmtattooassassins": 26,
+  "seibubloodbros": 21,
+  "seibucupsoccer": 23,
+  "taitoasuka": 25,
+  "tattooassassins": 27
  },
- "timestamp": 1796996656,
+ "timestamp": 1797442751,
  "v": 1
 }
