@@ -1,0 +1,82 @@
+<misterromdescription>
+  <name>Blood Bros (World)</name>
+  <setname>bloodbro</setname>
+  <mameversion>0264</mameversion>
+  <rbf>rmSeibuBloodBros</rbf>
+  <year>1990</year>
+  <manufacturer>TAD Corporation</manufacturer>
+  <category>Shoot</category>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <players>2</players>
+  <joystick>8-way</joystick>
+  <num_buttons>3</num_buttons>
+  <buttons default="A,B,X,Y,Start" names="Fire,Roll,Dynamite,Service,-,-,Start,Coin,Pause"/>
+
+  <switches default="FF,FF">
+    <!-- Blood Bros DIPs, as MAME bloodbro.cpp (the same for World, Japan, Japan rev A, Korea and US).
+         16-bit word read at $E0000, active low: SW1 = bits 0-7, SW2 = bits 8-15.
+         Default FFFF = Mode 1, 1C 1C, 3 lives, 300K 500K+, Normal, continue Yes, demo sounds On.
+         Coin Mode 2 reads the coinage switches as two pairs: SW1:2-3 = Coin A (5C 1C, 3C 1C, 2C 1C, 1C 1C)
+         and SW1:4-5 = Coin B (1C 6C, 1C 5C, 1C 3C, 1C 2C), values 0..3 of each pair. -->
+    <!-- SW1 -->
+    <dip bits="0"     ids="Mode 2,Mode 1" name="Coin Mode"/>
+    <dip bits="1,4"   ids="Free Play,8C 3C,5C 3C,3C 2C,2C 3C,1C 6C,1C 5C,1C 4C,1C 3C,1C 2C,6C 1C,5C 1C,4C 1C,3C 1C,2C 1C,1C 1C" name="Coinage (Mode 1)"/>
+    <dip bits="5"     ids="x2,Normal" name="Starting Coin"/>
+    <dip bits="6"     ids="On,Off" name="Unknown SW1:7"/>
+    <dip bits="7"     ids="On,Off" name="Unknown SW1:8"/>
+    <!-- SW2 -->
+    <dip bits="8,9"   ids="1,5,2,3" name="Lives"/>
+    <dip bits="10,11" ids="None,500K,500K+,300K 500K+" name="Bonus Life"/>
+    <dip bits="12,13" ids="Very Hard,Hard,Easy,Normal" name="Difficulty"/>
+    <dip bits="14"    ids="No,Yes" name="Allow Continue"/>
+    <dip bits="15"    ids="Off,On" name="Demo Sounds"/>
+  </switches>
+
+  <rom index="1">
+    <!-- game of the core: 01 = Blood Bros -->
+    <part>01</part>
+  </rom>
+  <rom index="0" zip="bloodbro.zip" md5="None">
+    <!-- maincpu 512KB @ 0x000000 (4× 128KB interleaved word) -->
+    <interleave output="16">
+      <part name="1.u022.8n" crc="ac6719e7" map="10"/>
+      <part name="2.u021.7n" crc="204dca6e" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="3.u024.8l" crc="18d3c460" map="10"/>
+      <part name="4.u023.7l" crc="fd951c2c" map="01"/>
+    </interleave>
+
+    <!-- txtiles 128KB @ 0x080000 — file order SWAPPED (bb_06 first, bb_05 second)
+         to align with the GundamSD/DCon convention (planes 2,3 in the first
+         SDRAM slot → charrom_lo, planes 0,1 in the second slot → charrom_hi).
+         The pen decode in text_renderer is "Fix D3 swap" (see DCon). -->
+    <interleave output="16"><part name="bb_06.u063.6d" crc="7092e35b" map="21"/></interleave>
+    <interleave output="16"><part name="bb_05.u061.6f" crc="04ba6d19" map="21"/></interleave>
+
+    <!-- bgtiles 1024KB @ 0x0A0000 (Blood Bros: shared by BG AND FG layers).
+         The file fills 1MB contiguously, covering the BG_BASE slot (512KB) +
+         the FG_BASE slot (512KB), 1MB in total. sdram_bridge maps the FG kind to BG_BASE
+         so BG and FG both read from 0x0A0000 with tile_idx 0..8191. -->
+    <interleave output="16"><part name="blood_bros_bk__=c=1990_tad_corp.u064.4d" crc="1aa87ee6" map="21"/></interleave>
+
+    <!-- mgtiles 1024KB slot: empty (Blood Bros NO MG layer) -->
+    <part repeat="0x100000">00</part>
+
+    <!-- sprites 1024KB @ 0x2A0000 (blood_bros_obj 1MB) -->
+    <interleave output="16"><part name="blood_bros_obj__=c=1990_tad_corp.u078.2n" crc="d27c3952" map="21"/></interleave>
+
+    <!-- Sprites 2MB SDRAM slot: 1MB padding -->
+    <part repeat="0x100000">00</part>
+
+    <!-- oki 128KB @ 0x4A0000 (bb_08 128KB) -->
+    <interleave output="16"><part name="bb_08.u095.5a" crc="deb1b975" map="21"/></interleave>
+    <part repeat="0x20000">00</part>
+
+    <!-- audiocpu 32KB @ 0x4E0000 (bb_07 Z80 program) -->
+    <interleave output="16"><part name="bb_07.u1016.6a" crc="411b94e8" map="21"/></interleave>
+  </rom>
+
+  <mratimestamp>20260512000000</mratimestamp>
+</misterromdescription>
