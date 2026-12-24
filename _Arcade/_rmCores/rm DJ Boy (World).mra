@@ -1,0 +1,68 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm DJ Boy (World)</name>
+    <setname>djboy</setname>
+    <rbf>rmKanekoPandora</rbf>
+    <mameversion>0280</mameversion>
+    <year>1989</year>
+    <manufacturer>Kaneko</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>horizontal</rotation>
+    <region>World</region>
+
+    <switches default="00,00">
+        <!-- DSW1 -->
+        <dip name="Flip Screen" bits="1" ids="Off,On"/>
+        <dip name="Service Mode" bits="2" ids="Off,On"/>
+        <dip name="Coin A" bits="4,5" ids="1c/1cr,1c/2cr,2c/1cr,2c/3cr"/>
+        <dip name="Coin B" bits="6,7" ids="1c/1cr,1c/2cr,2c/1cr,2c/3cr"/>
+        <!-- DSW2 -->
+        <dip name="Difficulty" bits="8,9" ids="Normal,Easy,Hard,Hardest"/>
+        <dip name="Bonus (x1000)" bits="10,11" ids="10-90 odd,10-90 all,20/50,None"/>
+        <dip name="Lives" bits="12,13" ids="5,3,7,9"/>
+        <dip name="Demo Sounds" bits="14" ids="On,Off"/>
+        <dip name="Stereo Sound" bits="15" ids="On,Off"/>
+    </switches>
+
+    <buttons names="Punch,Kick,Jump,-,-,-,Start,Coin,Pause" default="A,B,X,Start,R,L"/>
+
+    <!-- Configuration loaded BEFORE the ROMs (doc 16):
+         byte 0 = game_id : 00 DJ Boy, 01 Heavy Unit, 02 Air Buster
+         byte 1 = set_var : DJ Boy main bankxor (00 World/US, 1F Japan),
+                            Air Buster 01 = bootleg without CALC1
+         bytes 2-3 free. 4 bytes = 2 whole words (16-bit ioctl). -->
+    <rom index="1">
+        <part>00 00 00 00</part>
+    </rom>
+
+    <!-- ioctl layout: 0x000000 main | 0x040000 sub | 0x080000 sound | 0x0A0000 MCU
+         0x0B0000 OKI | 0x100000 sprite | 0x300000 BG tiles. MAME ROMs with no
+         transformations; gaps in the MAME regions are 00, the rest of the slots FF. -->
+    <rom index="0" zip="djboy.zip" md5="2adef24ed17d199bf681b56e8f4e85df">
+        <!-- main Z80: 0x000000 -->
+        <part name="djboy.4b" crc="354531ec"/>
+        <part name="bs100.4d" crc="081e8af8"/>
+        <!-- sub Z80: 0x040000 -->
+        <part name="djboy.5y" crc="91eb189a"/>
+        <part name="bs101.6w" crc="a7c85577"/>
+        <part repeat="0x10000">FF</part>
+        <!-- sound Z80: 0x080000 -->
+        <part name="bs200.8c" crc="f6c19e51"/>
+        <!-- MCU 8051: 0x0A0000 -->
+        <part name="beast.9s" crc="ebe0f5f3"/>
+        <part repeat="0xF000">FF</part>
+        <!-- OKI M6295: 0x0B0000 -->
+        <part name="bs203.5j" crc="805341fb"/>
+        <part repeat="0x10000">FF</part>
+        <!-- sprite PANDORA (SDRAM ba0): 0x100000 -->
+        <part name="bs000.1h" crc="be4bf805"/>
+        <part name="bs001.1f" crc="fdf36e6b"/>
+        <part name="bs002.1d" crc="c52fee7f"/>
+        <part name="bs003.1k" crc="ed89acb4" length="0x70000"/>
+        <part name="bs06.1b" crc="22c8aa08"/>
+        <!-- BG tiles (SDRAM ba1): 0x300000 -->
+        <part name="bs004.1s" crc="2f1392c3"/>
+        <part name="bs005.1u" crc="46b400c4"/>
+    </rom>
+</misterromdescription>

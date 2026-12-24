@@ -1,0 +1,74 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Air Buster - Trouble Specialty Raid Unit (bootleg)</name>
+    <setname>airbustrb</setname>
+    <rbf>rmKanekoPandora</rbf>
+    <mameversion>0280</mameversion>
+    <year>1990</year>
+    <manufacturer>bootleg</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>horizontal</rotation>
+    <region>Japan</region>
+
+    <switches default="FF,FF">
+        <!-- DSW1 (airbustr.cpp INPUT_PORTS airbustrj), read through YM2203 port A -->
+        <dip name="Flip Screen" bits="1" ids="On,Off"/>
+        <dip name="Service Mode" bits="2" ids="On,Off"/>
+        <dip name="Coin A" bits="4,5" ids="2c/3cr,2c/1cr,1c/2cr,1c/1cr"/>
+        <dip name="Coin B" bits="6,7" ids="2c/3cr,2c/1cr,1c/2cr,1c/1cr"/>
+        <!-- DSW2, YM2203 port B -->
+        <dip name="Difficulty" bits="8,9" ids="Very Difficult,Difficult,Easy,Normal"/>
+        <dip name="Freeze" bits="11" ids="On,Off"/>
+        <dip name="Lives" bits="12,13" ids="7,5,4,3"/>
+        <dip name="Demo Sounds" bits="14" ids="Off,On"/>
+    </switches>
+
+    <buttons names="Shot1,Shot2,-,-,-,-,Start,Coin,Pause" default="A,B,Start,R,L"/>
+
+    <!-- Configuration loaded BEFORE the ROMs (doc 16):
+         byte 0 = game_id : 00 DJ Boy, 01 Heavy Unit, 02 Air Buster
+         byte 1 = set_var : DJ Boy main bankxor (00 World/US, 1F Japan),
+                            Air Buster 01 = bootleg without CALC1
+         bytes 2-3 free. 4 bytes = 2 whole words (16-bit ioctl). -->
+    <rom index="1">
+        <part>02 01 00 00</part>
+    </rom>
+
+    <!-- ioctl layout: 0x000000 main | 0x040000 sub | 0x080000 sound | 0x0A0000 MCU
+         0x0B0000 OKI | 0x100000 sprite | 0x300000 BG tiles. MAME ROMs with no
+         transformations; gaps in the MAME regions are 00, the rest of the slots FF. -->
+    <rom index="0" zip="airbustrb.zip|airbustr.zip" md5="4f2210e8c6eafe8a3bbda8659bc7fa4d">
+        <!-- main Z80: 0x000000 -->
+        <part name="airbustrb/5.bin" crc="9e4216a2"/>
+        <part repeat="0x20000">FF</part>
+        <!-- sub Z80: 0x040000 -->
+        <part name="airbustrb/1.bin" crc="85464124"/>
+        <part repeat="0x20000">FF</part>
+        <!-- sound Z80: 0x080000 -->
+        <part name="pr-21.bin" crc="6e0a5df0"/>
+        <!-- MCU 8051: 0x0A0000 -->
+        <part repeat="0x10000">FF</part>
+        <!-- OKI M6295: 0x0B0000 -->
+        <part name="airbustrb/4.bin" crc="21d9bfe3"/>
+        <part name="airbustrb/3.bin" crc="58cd19e2"/>
+        <part repeat="0x10000">FF</part>
+        <!-- sprite PANDORA (SDRAM ba0): 0x100000 -->
+        <part name="airbustrb/13.bin" crc="75dee86d"/>
+        <part name="airbustrb/12.bin" crc="c98a8333"/>
+        <part name="airbustrb/11.bin" crc="4e9baebd"/>
+        <part name="airbustrb/10.bin" crc="63dc8cd8"/>
+        <part name="pr-02.bin" crc="6bbd5e46"/>
+        <part repeat="0x70000">00</part>
+        <part repeat="0x100000">FF</part>
+        <!-- BG tiles (SDRAM ba1): 0x300000 -->
+        <interleave output="16">
+            <part name="airbustrb/7.bin" crc="2e3bf0a2" map="01"/>
+            <part name="airbustrb/9.bin" crc="2c23c646" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="airbustrb/6.bin" crc="0d6cd470" map="01"/>
+            <part name="airbustrb/8.bin" crc="b3372e51" map="10"/>
+        </interleave>
+    </rom>
+</misterromdescription>
