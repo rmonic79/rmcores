@@ -1,0 +1,48 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Super Doubles Tennis</name>
+    <setname>sdtennis</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1983</year>
+    <manufacturer>Data East Corporation</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,FF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Test Mode" bits="4,5" ids="Video Tests Only,No Effect,All Tests,Off"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="1,2"/>
+        <dip name="Bonus Life" bits="9,10" ids="None,3 Sets won,2 Sets won,1 Set won"/>
+        <dip name="Unknown" bits="11" ids="On,Off"/>
+        <dip name="Copyright" bits="13,14,15" ids="Data East Corporation,Data East Corporation,Data East Corporation,Special Coinage (A 3 Credits / B 8 Credits),Data East Corporation,Data East Corporation,Data East USA,Data East Corporation"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>0A</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="sdtennis.zip" md5="None">
+        <part name="ao_08.12b" crc="6193724c" length="0x2000"/>
+        <part name="ao_07.12c" crc="064888db" length="0x2000"/>
+        <part name="ao_06.12d" crc="413c984c" length="0x2000"/>
+        <part name="ao_05.6c" crc="46833e38" length="0x1000"/>
+        <part name="ao_00.4e" crc="f4e0cbd6" length="0x2000"/>
+        <part name="ao_01.4f" crc="f99029da" length="0x2000"/>
+        <part name="ao_02.4h" crc="c3077555" length="0x2000"/>
+        <part name="ao_03.10e" crc="1977db9b" length="0x1000"/>
+        <part name="ao_04.10f" crc="921952af" length="0x1000"/>
+    </rom>
+</misterromdescription>

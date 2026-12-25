@@ -1,0 +1,50 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Tennis (bootleg of Pro Tennis)</name>
+    <setname>protennb</setname>
+    <parent>protenn</parent>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>bootleg</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="FF,FF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Control Panel" bits="6" ids="Cocktail,Upright"/>
+        <dip name="Cabinet" bits="7" ids="Cocktail,Upright"/>
+        <dip name="Lives" bits="8" ids="3,2"/>
+        <dip name="Bonus Life" bits="9,10" ids="None,30000,20000,10000"/>
+        <dip name="Difficulty" bits="11" ids="Professional,Amateur"/>
+        <dip name="Country Code" bits="13,14,15" ids="-,-,F,E,D,C,B,A"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>08</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="protennb.zip|protenn.zip" md5="None">
+        <part name="t6.a1" crc="e89cc295" length="0x1000"/>
+        <part name="t5.a3" crc="9131ed87" length="0x1000"/>
+        <part name="t4.a4" crc="01dc0e71" length="0x1000"/>
+        <part name="t3.a6" crc="6253acec" length="0x1000"/>
+        <part name="t2.a8" crc="6faf561c" length="0x1000"/>
+        <part name="t1.a9" crc="baa330ae" length="0x1000"/>
+        <part name="t7.b1" crc="a6bcc2d1" length="0x1000"/>
+        <part repeat="0xF000">00</part>
+        <part name="82s123n.a8" crc="6a0006ac" length="0x20"/>
+        <part name="82s123n.j10" crc="27b004e3" length="0x20"/>
+    </rom>
+</misterromdescription>

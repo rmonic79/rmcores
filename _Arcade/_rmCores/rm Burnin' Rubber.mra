@@ -1,0 +1,47 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Burnin' Rubber</name>
+    <setname>brubber</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>Data East</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,F7,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="30000 Only,20000 Only,Every 70000,Every 30000"/>
+        <dip name="Allow Continue" bits="11" ids="Yes,No"/>
+        <dip name="Difficulty" bits="12" ids="Hard,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>09</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="brubber.zip" md5="None">
+        <part repeat="0x2000">00</part>
+        <part name="brubber.12c" crc="b5279c70" length="0x2000"/>
+        <part name="brubber.12d" crc="b2ce51f5" length="0x2000"/>
+        <part name="bnj6c.bin" crc="8c02f662" length="0x1000"/>
+        <part name="bnj4e.bin" crc="b864d082" length="0x2000"/>
+        <part name="bnj4f.bin" crc="6c31d77a" length="0x2000"/>
+        <part name="bnj4h.bin" crc="5824e6fb" length="0x2000"/>
+        <part name="bnj10e.bin" crc="f4e9eb49" length="0x1000"/>
+        <part name="bnj10f.bin" crc="a9ffacb4" length="0x1000"/>
+    </rom>
+</misterromdescription>

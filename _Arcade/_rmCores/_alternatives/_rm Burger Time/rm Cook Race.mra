@@ -1,0 +1,54 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Cook Race</name>
+    <setname>cookrace</setname>
+    <parent>btime</parent>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>bootleg</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,BF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="50000,40000,30000,20000"/>
+        <dip name="Enemies" bits="11" ids="6,4"/>
+        <dip name="End of Level Pepper" bits="12" ids="Yes,No"/>
+        <dip name="Difficulty" bits="14,15" ids="Hardest,Hard,Normal,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Pepper,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>04</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="cookrace.zip|btime.zip" md5="None">
+        <part name="1f.1" crc="68759d32" length="0x2000"/>
+        <part name="2f.2" crc="be7d72d1" length="0x2000"/>
+        <part repeat="0x1FE0">00</part>
+        <part name="2k" crc="e2553b3d" length="0x20"/>
+        <part name="6f.6" crc="6b8e0272" length="0x1000"/>
+        <part name="m8.7" crc="a1a0d5a6" length="0x2000"/>
+        <part name="m7.8" crc="1104f497" length="0x2000"/>
+        <part name="m6.9" crc="d0d94477" length="0x2000"/>
+        <part name="2f.3" crc="28609a75" offset="0x800" length="0x800"/>
+        <part name="4f.4" crc="7742e771" offset="0x800" length="0x800"/>
+        <part name="5f.5" crc="611c686f" offset="0x800" length="0x800"/>
+        <part repeat="0x7800">00</part>
+        <part name="f9.clr" crc="c2348c1d" length="0x20"/>
+        <part name="b7" crc="e4268fa6" length="0x20"/>
+    </rom>
+</misterromdescription>

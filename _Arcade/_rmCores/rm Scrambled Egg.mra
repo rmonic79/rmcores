@@ -1,0 +1,52 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Scrambled Egg</name>
+    <setname>scregg</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1983</year>
+    <manufacturer>Technos Japan</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,85,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="70000,50000,30000,Never"/>
+        <dip name="Difficulty" bits="15" ids="Hard,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>0B</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="scregg.zip" md5="None">
+        <part name="d00.e14" crc="29226d77" length="0x1000"/>
+        <part name="d10.d14" crc="eb143880" length="0x1000"/>
+        <part name="d20.c14" crc="4455f262" length="0x1000"/>
+        <part name="d30.b14" crc="044ac5d2" length="0x1000"/>
+        <part name="d40.a14" crc="b5a0814a" length="0x1000"/>
+        <part repeat="0x2000">00</part>
+        <part name="d50.j12" crc="a485c10c" length="0x1000"/>
+        <part name="d60.j10" crc="1fd4e539" length="0x1000"/>
+        <part name="d70.h12" crc="8454f4b2" length="0x1000"/>
+        <part name="d80.h10" crc="72bd89ee" length="0x1000"/>
+        <part name="d90.g12" crc="ff3c2894" length="0x1000"/>
+        <part name="da0.g10" crc="9c20214a" length="0x1000"/>
+        <part repeat="0x9000">00</part>
+        <part name="dc0.c6" crc="ff23bdd6" length="0x20"/>
+        <part name="db1.b4" crc="7cc4824b" length="0x20"/>
+    </rom>
+</misterromdescription>

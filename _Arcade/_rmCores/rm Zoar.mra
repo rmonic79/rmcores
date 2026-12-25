@@ -1,0 +1,64 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Zoar</name>
+    <setname>zoar</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>Data East USA</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,EF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Leave Off" bits="5" ids="On,Off"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="20000,15000,10000,5000"/>
+        <dip name="Difficulty" bits="11" ids="Hard,Easy"/>
+        <dip name="Number Of Buttons" bits="12" ids="3 (Manual Weapon Select),2 (Auto Weapon Select)"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>3</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,B,X,Start" names="Button 1,Button 2,Button 3,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>06</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="zoar.zip" md5="None">
+        <part repeat="0x3000">00</part>
+        <part name="z15.12b" crc="1f0cfdb7" length="0x1000"/>
+        <part name="z16.13b" crc="7685999c" length="0x1000"/>
+        <part name="z17.15b" crc="619ea867" length="0x1000"/>
+        <part name="z09.13c" crc="18d96ff1" length="0x1000"/>
+        <part name="z00.3l" crc="fd2dcb64" length="0x1000"/>
+        <part name="z01.5l" crc="74d3ca48" length="0x1000"/>
+        <part name="z03.8l" crc="77b7df14" length="0x1000"/>
+        <part name="z04.9l" crc="9be786de" length="0x1000"/>
+        <part name="z06.12l" crc="07638c71" length="0x1000"/>
+        <part name="z07.14l" crc="f4710f25" length="0x1000"/>
+        <part name="z10.1b" crc="aa8bcab8" length="0x800"/>
+        <part name="z11.3b" crc="dcdad357" length="0x800"/>
+        <part name="z12.4b" crc="ed317e40" length="0x800"/>
+        <part repeat="0x800">00</part>
+        <part name="z02.6l" crc="d8c3c122" length="0x1000"/>
+        <part name="z02.6l" crc="d8c3c122" length="0x1000"/>
+        <part name="z05.14l" crc="05dc6b09" length="0x1000"/>
+        <part name="z05.14l" crc="05dc6b09" length="0x1000"/>
+        <part name="z08.15l" crc="9a148551" length="0x1000"/>
+        <part name="z08.15l" crc="9a148551" length="0x1000"/>
+        <part name="z13.6b" crc="8fefa960" length="0x1000"/>
+        <part name="z20.1l" crc="a63f0a07" length="0x20"/>
+        <part name="z21.2l" crc="5e1e5788" length="0x20"/>
+        <part name="z19.7b" crc="03ee3a96" length="0x20"/>
+    </rom>
+</misterromdescription>

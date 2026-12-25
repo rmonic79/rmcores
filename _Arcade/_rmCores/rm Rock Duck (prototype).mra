@@ -1,0 +1,48 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Rock Duck (prototype?)</name>
+    <setname>rockduck</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1983</year>
+    <manufacturer>Datel SAS</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,85,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="3,2"/>
+        <dip name="Bonus Life" bits="9,10" ids="70000,50000,30000,Never"/>
+        <dip name="Difficulty" bits="15" ids="Hard,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>0D</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="rockduck.zip" md5="None">
+        <part name="rde.bin" crc="56e2a030" offset="0x1000" length="0x1000"/>
+        <part name="rde.bin" crc="56e2a030" length="0x1000"/>
+        <part name="rdc.bin" crc="482d9a0c" offset="0x1000" length="0x1000"/>
+        <part name="rdc.bin" crc="482d9a0c" length="0x1000"/>
+        <part name="rdb.bin" crc="974626f2" offset="0x1000" length="0x1000"/>
+        <part repeat="0x2000">00</part>
+        <part name="rd3.rdg" crc="8a3f1e53" length="0x2000"/>
+        <part name="rd2.rdh" crc="e94e673e" length="0x2000"/>
+        <part name="rd1.rdj" crc="654afff2" length="0x2000"/>
+        <part repeat="0x9000">00</part>
+        <part name="eggs.c6" crc="e8408c81" length="0x20"/>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,58 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Burger Time (Data East USA)</name>
+    <setname>btime3</setname>
+    <parent>btime</parent>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>Data East USA Inc.</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,EF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Test Mode" bits="4,5" ids="Sound Test Only,Cross Hatch Only,Normal Test,Off"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="None,80000,50000,30000"/>
+        <dip name="Enemies" bits="11" ids="6,4"/>
+        <dip name="End of Level Pepper" bits="12" ids="Yes,No"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Pepper,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>00</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="btime3.zip|btime.zip" md5="None">
+        <part repeat="0x1000">00</part>
+        <part name="ab05a-3.12b" crc="12e9f58c" length="0x1000"/>
+        <part name="ab04-3.9b" crc="5d90c696" length="0x1000"/>
+        <part name="ab06-3.13b" crc="e0b993ad" length="0x1000"/>
+        <part name="ab05-3.10b" crc="c2b44b7f" length="0x1000"/>
+        <part name="ab07-3.15b" crc="91986594" length="0x1000"/>
+        <part name="ab14-1.12h" crc="f55e5211" length="0x1000"/>
+        <part name="ab12-1.7k" crc="6c79f79f" length="0x1000"/>
+        <part name="ab13-1.9k" crc="ac01042f" length="0x1000"/>
+        <part name="ab10-1.10k" crc="854a872a" length="0x1000"/>
+        <part name="ab11-1.12k" crc="d4848014" length="0x1000"/>
+        <part name="ab8-1.13k" crc="70b35bbe" length="0x1000"/>
+        <part name="ab9-1.15k" crc="8dec15e6" length="0x1000"/>
+        <part name="ab00-1.1b" crc="c7a14485" length="0x800"/>
+        <part name="ab01-1.3b" crc="25b49078" length="0x800"/>
+        <part name="ab02-1.4b" crc="b8ef56c3" length="0x800"/>
+        <part repeat="0x6800">00</part>
+        <part name="ab03-3.6b" crc="f699d797" length="0x800"/>
+    </rom>
+</misterromdescription>

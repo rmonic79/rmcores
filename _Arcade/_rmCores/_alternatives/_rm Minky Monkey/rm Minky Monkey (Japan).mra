@@ -1,0 +1,55 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Minky Monkey (Japan)</name>
+    <setname>mmonkeyj</setname>
+    <parent>mmonkey</parent>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>Technos Japan / Roller Tron</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,E9,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Free Play" bits="4" ids="On,Off"/>
+        <dip name="Control Panel" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="20000,Every 15000,Every 30000,None"/>
+        <dip name="Difficulty" bits="11,12" ids="Level Skip Mode (Cheat),Medium,Hard,Easy"/>
+        <dip name="Service Mode" bits="15" ids="On,Off"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>03</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="mmonkeyj.zip|mmonkey.zip" md5="None">
+        <part repeat="0x2000">00</part>
+        <part name="b00.e4" crc="8d31bf6a" length="0x1000"/>
+        <part name="b10.d4" crc="e54f584a" length="0x1000"/>
+        <part name="b20.b4" crc="9f606767" length="0x1000"/>
+        <part name="b30.a4" crc="a4e85439" length="0x1000"/>
+        <part name="b40.h1" crc="5bcb2e81" length="0x1000"/>
+        <part name="b50.l11" crc="b6aa8566" length="0x1000"/>
+        <part name="b60.m11" crc="6cc4d0c4" length="0x1000"/>
+        <part name="b70.l13" crc="2a343b7e" length="0x1000"/>
+        <part name="b80.m13" crc="0230b50d" length="0x1000"/>
+        <part name="b90.l14" crc="922bb3e1" length="0x1000"/>
+        <part name="ba0.m14" crc="f943e28c" length="0x1000"/>
+        <part repeat="0x9000">00</part>
+        <part name="bc0.m5" crc="55e28b32" length="0x20"/>
+        <part name="m3-7603-5.c4" crc="a29b4204" length="0x20"/>
+    </rom>
+</misterromdescription>

@@ -1,0 +1,48 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Dommy</name>
+    <setname>dommy</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1983</year>
+    <manufacturer>Technos Japan</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,85,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="70000,50000,30000,Never"/>
+        <dip name="Difficulty" bits="15" ids="Hard,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>0C</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="dommy.zip" md5="None">
+        <part name="dommy.e01" crc="9ae064ed" length="0x2000"/>
+        <part name="dommy.e11" crc="7c4fad5c" length="0x2000"/>
+        <part name="dommy.e21" crc="cd1a4d55" length="0x2000"/>
+        <part repeat="0x1000">00</part>
+        <part name="dommy.e50" crc="5e9db0a4" length="0x2000"/>
+        <part name="dommy.e40" crc="4d1c36fb" length="0x2000"/>
+        <part name="dommy.e30" crc="4e68bb12" length="0x2000"/>
+        <part repeat="0x9000">00</part>
+        <part name="dommy.e70" crc="50c1d86e" offset="0x8" length="0x18"/>
+        <part name="dommy.e70" crc="50c1d86e" length="0x8"/>
+        <part name="dommy.e60" crc="24da2b63" length="0x20"/>
+    </rom>
+</misterromdescription>

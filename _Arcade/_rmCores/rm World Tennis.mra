@@ -1,0 +1,52 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm World Tennis</name>
+    <setname>wtennis</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1982</year>
+    <manufacturer>bootleg</manufacturer>
+    <players>2</players>
+    <joystick>8-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,FF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin B" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin A" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="3,2"/>
+        <dip name="Bonus Life" bits="9,10" ids="None,30000,20000,10000"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>02</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="wtennis.zip" md5="None">
+        <part repeat="0x2000">00</part>
+        <part name="ten14.h4" crc="fd343474" length="0x800"/>
+        <part repeat="0x800">00</part>
+        <part name="ten4.d4" crc="e465d82c" length="0x1000"/>
+        <part name="ten3.c4" crc="8f090eab" length="0x1000"/>
+        <part name="ten2.a4" crc="d2f9dd30" length="0x1000"/>
+        <part name="ten1.h1" crc="40737ea7" length="0x1000"/>
+        <part name="ten7.l11" crc="aa935169" length="0x1000"/>
+        <part name="ten10.m11" crc="746be927" length="0x1000"/>
+        <part name="ten6.l13" crc="4fb8565d" length="0x1000"/>
+        <part name="ten9.m13" crc="4893286d" length="0x1000"/>
+        <part name="ten5.l14" crc="ea1efa5d" length="0x1000"/>
+        <part name="ten8.m14" crc="542ace7b" length="0x1000"/>
+        <part repeat="0x9000">00</part>
+        <part name="mb7051.m5" crc="f051cb28" length="0x20"/>
+        <part name="sb-4c" crc="a29b4204" length="0x20"/>
+    </rom>
+</misterromdescription>

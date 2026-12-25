@@ -1,0 +1,53 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Eggs (USA)</name>
+    <setname>eggs</setname>
+    <parent>scregg</parent>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1983</year>
+    <manufacturer>Technos Japan (Universal USA license)</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,85,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/2C,1C/3C,1C/1C"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="70000,50000,30000,Never"/>
+        <dip name="Difficulty" bits="15" ids="Hard,Easy"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>0B</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="eggs.zip|scregg.zip" md5="None">
+        <part name="d0a.e14" crc="4e216f9d" length="0x1000"/>
+        <part name="d1b.d14" crc="4edb267f" length="0x1000"/>
+        <part name="d2b.c14" crc="15a5c48c" length="0x1000"/>
+        <part name="d3a.b14" crc="5c11c00e" length="0x1000"/>
+        <part name="d4b.a14" crc="953faf07" length="0x1000"/>
+        <part repeat="0x2000">00</part>
+        <part name="d5a.j12" crc="ce4a2e46" length="0x1000"/>
+        <part name="d6a.j10" crc="a1bcaffc" length="0x1000"/>
+        <part name="d7a.h12" crc="9562836d" length="0x1000"/>
+        <part name="d8a.h10" crc="3cfb3a8e" length="0x1000"/>
+        <part name="d9a.g12" crc="679f8af7" length="0x1000"/>
+        <part name="daa.g10" crc="5b58d3b5" length="0x1000"/>
+        <part repeat="0x9000">00</part>
+        <part name="dca.c6" crc="e8408c81" length="0x20"/>
+        <part name="db1.b4" crc="7cc4824b" length="0x20"/>
+    </rom>
+</misterromdescription>

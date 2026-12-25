@@ -1,0 +1,53 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Lock'n'Chase</name>
+    <setname>lnc</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1981</year>
+    <manufacturer>Data East Corporation</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,FF,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Test Mode" bits="4,5" ids="RAM Test Only,All Tests,Watchdog Test Only,Off"/>
+        <dip name="Control Panel" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="None,30000,20000,15000"/>
+        <dip name="Game Speed" bits="11" ids="Fast,Slow"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>01</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="lnc.zip" md5="None">
+        <part repeat="0x2000">00</part>
+        <part name="s3-3d" crc="1ab4f2c2" length="0x1000"/>
+        <part name="s2-3c" crc="5e46b789" length="0x1000"/>
+        <part name="s1-3b" crc="1308a32e" length="0x1000"/>
+        <part name="s0-3a" crc="beb4b1fc" length="0x1000"/>
+        <part name="sa-1h" crc="379387ec" length="0x1000"/>
+        <part name="s4-11l" crc="a2162a9e" length="0x1000"/>
+        <part name="s5-11m" crc="12f1c2db" length="0x1000"/>
+        <part name="s6-13l" crc="d21e2a57" length="0x1000"/>
+        <part name="s7-13m" crc="c4f247cd" length="0x1000"/>
+        <part name="s8-15l" crc="672a92d0" length="0x1000"/>
+        <part name="s9-15m" crc="87c8ee9a" length="0x1000"/>
+        <part repeat="0x9000">00</part>
+        <part name="sc-5m" crc="2a976ebe" length="0x20"/>
+        <part name="sb-4c" crc="a29b4204" length="0x20"/>
+    </rom>
+</misterromdescription>

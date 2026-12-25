@@ -1,0 +1,63 @@
+<misterromdescription>
+    <about author="rmonic79" webpage="" source="" twitter=""/>
+    <name>rm Treasure Island (Data East)</name>
+    <setname>tisland</setname>
+    <rbf>rmBurgerTime</rbf>
+    <mameversion>0280</mameversion>
+    <year>1981</year>
+    <manufacturer>Data East Corporation</manufacturer>
+    <players>2</players>
+    <joystick>4-way</joystick>
+    <rotation>vertical (ccw)</rotation>
+
+    <switches default="3F,EB,00">
+        <!-- DSW1 = bits 0-7 (bit 7 is VBLANK, not a switch); DSW2 = bits 8-15 -->
+        <dip name="Coin A" bits="0,1" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Coin B" bits="2,3" ids="2C/1C,1C/3C,1C/2C,1C/1C"/>
+        <dip name="Leave Off" bits="4" ids="On,Off"/>
+        <dip name="Cabinet" bits="6" ids="Upright,Cocktail"/>
+        <dip name="Lives" bits="8" ids="5,3"/>
+        <dip name="Bonus Life" bits="9,10" ids="30000,20000,15000,10000"/>
+        <dip name="Enemies" bits="11" ids="6,4"/>
+        <dip name="End of Level Pepper" bits="12" ids="Yes,No"/>
+        <!-- byte 3 = options of the core, not seen by the game: bit 16 = 180-degree turn on CRT and HDMI -->
+        <dip name="Flip Screen" bits="16" ids="Off,On"/>
+    </switches>
+
+    <num_buttons>1</num_buttons>
+    <!-- the dashes are placeholders: Start, Coin, Pause must fall on joystick bits 10, 11, 12 -->
+    <buttons default="A,Start" names="Button,-,-,-,-,-,Start,Coin,Pause"/>
+
+    <!-- board of the driver (docs/btime_driver_boards.md section 1), before the ROMs -->
+    <rom index="1">
+        <part>05</part>
+    </rom>
+
+    <!-- layout of docs/btime_driver_boards.md section 2 -->
+    <rom index="0" zip="tisland.zip" md5="None">
+        <part name="t-04.b7" crc="641af7f9" length="0x1000"/>
+        <part name="t-07.b11" crc="6af00c8b" length="0x1000"/>
+        <part name="t-05.b9" crc="95b1a1d3" length="0x1000"/>
+        <part name="t-08.b13" crc="b7bbc008" length="0x1000"/>
+        <part name="t-06.b10" crc="5a6783cf" length="0x1000"/>
+        <part name="t-09.b14" crc="5b26771a" length="0x1000"/>
+        <part name="t-0a.j11" crc="807e1652" length="0x1000"/>
+        <part name="t-13.k14" crc="95bdec2f" length="0x1000"/>
+        <part name="t-13.k14" crc="95bdec2f" length="0x1000"/>
+        <part name="t-10.k10" crc="3ba416cb" length="0x1000"/>
+        <part name="t-10.k10" crc="3ba416cb" length="0x1000"/>
+        <part name="t-0d.k5" crc="3d3e40b2" length="0x1000"/>
+        <part name="t-0d.k5" crc="3d3e40b2" length="0x1000"/>
+        <part name="t-00.b1" crc="05eaf899" length="0x800"/>
+        <part name="t-01.b2" crc="f692e9e0" length="0x800"/>
+        <part name="t-02.b4" crc="88396cae" length="0x800"/>
+        <part repeat="0x800">00</part>
+        <part name="t-11.k11" crc="779cc47c" length="0x1000"/>
+        <part name="t-12.k13" crc="c804a8aa" length="0x1000"/>
+        <part name="t-0e.k6" crc="63aa2b22" length="0x1000"/>
+        <part name="t-0f.k8" crc="3eeca392" length="0x1000"/>
+        <part name="t-0b.k2" crc="ec416f20" length="0x1000"/>
+        <part name="t-0c.k4" crc="428513a7" length="0x1000"/>
+        <part name="t-03.b5" crc="68df6d50" length="0x1000"/>
+    </rom>
+</misterromdescription>
