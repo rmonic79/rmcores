@@ -1,0 +1,73 @@
+<misterromdescription>
+  <name>Strider (USA, B-Board 89624B-3)</name>
+  <setname>striderua</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1989</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,8D,FF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6,7" ids="Cocktail,?,Upright 2 Players,Upright 1 Player" name="Cabinet"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,1 (Easiest),2,3,4 (Normal)" name="Difficulty"/>
+    <dip bits="11" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="12,13" ids="30K &amp; 60K only,20K &amp; 60K only,30K; 50K then every 70K,20K; 40K then every 60K" name="Bonus Life"/>
+    <dip bits="14,15" ids="-1,?,Default,-3" name="Internal Diff. on Life Loss"/>
+    <dip bits="16,17" ids="2,5,4,3" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Freeze"/>
+    <dip bits="19" ids="On,Off" name="Free Play"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>FF 00 00 FF FF FF FF 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 05 0A 00 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 10 00 00 00 00 00 00 00 FF 03 00 00 01 00 00 00 00 00 00 00 FF 4F 00 00</part>
+    <part>04 00 00 00 00 40 00 00 FF 7F 00 00 08 01 00 00 00 00 00 00 FF 7F 00 00 02 01 00 00 00 70 00 00</part>
+    <part>FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="strider.zip|striderua.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="30.11f" crc="66aec273" map="01"/>
+      <part name="35.11h" crc="50e0e865" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="31.12f" crc="eae93bd1" map="01"/>
+      <part name="36.12h" crc="b904a31d" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="st-14.8h" crc="9b3cfc08" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="st-2.8a" crc="4eee9aea" map="00000021"/>
+      <part name="st-11.10a" crc="2d7f21e4" map="00002100"/>
+      <part name="st-5.4a" crc="7705aa46" map="00210000"/>
+      <part name="st-9.6a" crc="5b18b722" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="st-1.7a" crc="005f000b" map="00000021"/>
+      <part name="st-10.9a" crc="b9441519" map="00002100"/>
+      <part name="st-4.3a" crc="b7d04e8b" map="00210000"/>
+      <part name="st-8.5a" crc="6b4713b4" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="09.12b" crc="08d63519" offset="0x0" length="0x8000"/>
+    <part name="09.12b" crc="08d63519" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="18.11c" crc="4386bc80"/>
+    <part name="19.12c" crc="444536d7"/>
+  </rom>
+</misterromdescription>

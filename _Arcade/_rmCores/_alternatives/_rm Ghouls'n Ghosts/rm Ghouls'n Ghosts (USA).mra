@@ -1,0 +1,84 @@
+<misterromdescription>
+  <name>Ghouls'n Ghosts (USA)</name>
+  <setname>ghoulsu</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1988</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,F7,FF">
+    <dip bits="0,3" ids="?,?,?,?,?,Level 6,Level 5 (2nd half),Level 5 (1st half),Level 4 (2nd half),Level 4 (1st half),Level 3 (2nd half),Level 3 (1st half),Level 2 (2nd half),Level 2 (1st half),Level 1 (2nd half),Level 1 (1st half)" name="Starting Level"/>
+    <dip bits="4" ids="On,Off" name="Invulnerability"/>
+    <dip bits="5" ids="On,Off" name="Slow Motion"/>
+    <dip bits="6,7" ids="Cocktail,?,Upright 2 Players,Upright 1 Player" name="Cabinet"/>
+    <dip bits="8,10" ids="?,Super Weapon,Shield,Axe,Sword,Torch,Knife,Spear" name="Starting Weapon"/>
+    <dip bits="11,13" ids="?,?,?,Golden Armor,None (old man),None (young man),Silver Armor,?" name="Armor on New Life"/>
+    <dip bits="15" ids="On,Off" name="Freeze"/>
+    <dip bits="16,17" ids="2,5,4,3" name="Lives"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>FF 00 00 FF FF FF FF 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 03 0A 00 00 80 00 00 00 20 00 00</part>
+    <part>00 20 00 00 00 00 00 00 08 01 00 00 00 80 00 00 FF BF 00 00 01 02 00 00 00 20 00 00 FF 3F 00 00</part>
+    <part>1F 00 00 00 00 00 00 00 FF FF 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="ghouls.zip|ghoulsu.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="dmu_29.10h" crc="334d85b2" map="01"/>
+      <part name="dmu_30.10j" crc="cee8ceb5" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="dmu_27.9h" crc="4a524140" map="01"/>
+      <part name="dmu_28.9j" crc="94aae205" map="10"/>
+    </interleave>
+    <part name="dm-17.7j" crc="3ea1b0f2"/>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="dm-05.3a" crc="0ba9c0b0" map="00000021"/>
+      <part name="dm-07.3f" crc="5d760ab9" map="00002100"/>
+      <part name="dm-06.3c" crc="4ba90b59" map="00210000"/>
+      <part name="dm-08.3g" crc="4bdee9de" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="09.4a" crc="ae24bb19" map="00000001"/>
+      <part name="18.7a" crc="d34e271a" map="00000010"/>
+      <part name="13.4e" crc="3f70dd37" map="00000100"/>
+      <part name="22.7e" crc="7e69e2e6" map="00001000"/>
+      <part name="11.4c" crc="37c9b6c6" map="00010000"/>
+      <part name="20.7c" crc="2f1345b4" map="00100000"/>
+      <part name="15.4g" crc="3c2a212a" map="01000000"/>
+      <part name="24.7g" crc="889aac05" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="10.4b" crc="bcc0f28c" map="00000001"/>
+      <part name="19.7b" crc="2a40166a" map="00000010"/>
+      <part name="14.4f" crc="20f85c03" map="00000100"/>
+      <part name="23.7f" crc="8426144b" map="00001000"/>
+      <part name="12.4d" crc="da088d61" map="00010000"/>
+      <part name="21.7d" crc="17e11df0" map="00100000"/>
+      <part name="16.4h" crc="f187ba1c" map="01000000"/>
+      <part name="25.7h" crc="29f79c78" map="10000000"/>
+    </interleave>
+    <part repeat="0x500000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="26.10a" crc="3692f6e5" offset="0x0" length="0x8000"/>
+    <part name="26.10a" crc="3692f6e5" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part repeat="0x40000">FF</part>
+  </rom>
+</misterromdescription>

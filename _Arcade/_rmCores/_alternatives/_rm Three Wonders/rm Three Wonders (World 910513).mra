@@ -1,0 +1,80 @@
+<misterromdescription>
+  <name>Three Wonders (World 910513)</name>
+  <setname>3wondersr1</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1991</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack/Shot,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,9A,99">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="Free Play"/>
+    <dip bits="7" ids="On,Off" name="Freeze"/>
+    <dip bits="8,9" ids="5,3,2,1" name="Lives (Midnight Wanderers)"/>
+    <dip bits="10,11" ids="Hardest,Hard,Normal,Easy" name="Difficulty (Midnight Wanderers)"/>
+    <dip bits="12,13" ids="5,3,2,1" name="Lives (Chariot)"/>
+    <dip bits="14,15" ids="Hardest,Hard,Normal,Easy" name="Difficulty (Chariot)"/>
+    <dip bits="16,17" ids="5,3,2,1" name="Lives (Don't Pull)"/>
+    <dip bits="18,19" ids="Hardest,Hard,Normal,Easy" name="Difficulty (Don't Pull)"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 08 0E 0C 0A 08 28 26 24 22 20 30 20 04 08 12 12 FF FF FF 06 0A 00 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 53 00 00 02 00 00 00 00 54 00 00 FF 6F 00 00</part>
+    <part>08 00 00 00 00 70 00 00 FF 7F 00 00 08 01 00 00 00 00 00 00 FF 3F 00 00 04 01 00 00 00 28 00 00</part>
+    <part>FF 7F 00 00 01 01 00 00 00 54 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="3wonders.zip|3wondersr1.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="rte_30.11f" crc="0d541519" map="01"/>
+      <part name="rte_35.11h" crc="73dd0e20" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="rte_31.12f" crc="33e0337d" map="01"/>
+      <part name="rte_36.12h" crc="a8865243" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="rte_28.9f" crc="054137c8" map="01"/>
+      <part name="rte_33.9h" crc="7264cb1b" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="rte_29.10f" crc="9a8df1e4" map="01"/>
+      <part name="rte_34.10h" crc="6348a79d" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="rt-5m.7a" crc="86aef804" map="00000021"/>
+      <part name="rt-7m.9a" crc="4f057110" map="00002100"/>
+      <part name="rt-1m.3a" crc="902489d0" map="00210000"/>
+      <part name="rt-3m.5a" crc="e35ce720" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="rt-6m.8a" crc="13cb0e7c" map="00000021"/>
+      <part name="rt-8m.10a" crc="1f055014" map="00002100"/>
+      <part name="rt-2m.4a" crc="e9a034f4" map="00210000"/>
+      <part name="rt-4m.6a" crc="df0eea8b" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="rt_9.12b" crc="7d5a77a7" offset="0x0" length="0x8000"/>
+    <part name="rt_9.12b" crc="7d5a77a7" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="rt_18.11c" crc="f6dc0d3d"/>
+    <part name="rt_19.12c" crc="dbe64ad0"/>
+  </rom>
+</misterromdescription>

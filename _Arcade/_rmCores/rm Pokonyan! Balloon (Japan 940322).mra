@@ -1,0 +1,76 @@
+<misterromdescription>
+  <name>Pokonyan! Balloon (Japan 940322)</name>
+  <setname>pokonyan</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1994</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Spin,Throw,Button 3,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="BE,FB,FF">
+    <dip bits="0,1" ids="4C/1C,3C/1C,1C/1C,2C/1C" name="Coinage"/>
+    <dip bits="8,9" ids="Off,Every 4,Every 2,On" name="Demo Sounds"/>
+    <dip bits="10" ids="Not Used,Used" name="Prize Mode"/>
+    <dip bits="11" ids="On,Off" name="Credit Mode"/>
+    <dip bits="12" ids="2,3" name="Max Stage"/>
+    <dip bits="13" ids="On,Off" name="Card Check"/>
+    <dip bits="17" ids="On,Off" name="Body Check"/>
+    <dip bits="19" ids="On,Off" name="Screen Stop"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="23" ids="On,Off" name="Service Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 36 FF FF 04 0A 00 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 2F 00 00 02 00 00 00 00 70 00 00 FF 7F 00 00</part>
+    <part>08 00 00 00 00 30 00 00 FF 3F 00 00 04 00 00 00 00 40 00 00 FF 6F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="pokonyan.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="xmqq-12f.bin" crc="196297bf" map="01"/>
+      <part name="xmqq-12h.bin" crc="2d7ee2e9" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="xmqq-13f.bin" crc="8f6abf26" map="01"/>
+      <part name="xmqq-13h.bin" crc="3fefe432" map="10"/>
+    </interleave>
+    <part repeat="0x380000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="xmqq-4b.bin" crc="933ab76d" map="00000001"/>
+      <part name="xmqq-4a.bin" crc="b098e7a9" map="00000010"/>
+      <part name="xmqq-9b.bin" crc="b66d62d4" map="00000100"/>
+      <part name="xmqq-9a.bin" crc="9c23e40b" map="00001000"/>
+      <part name="xmqq-5e.bin" crc="63d06d6f" map="00010000"/>
+      <part name="xmqq-5c.bin" crc="e2169bb5" map="00100000"/>
+      <part name="xmqq-8h.bin" crc="113121f5" map="01000000"/>
+      <part name="xmqq-8f.bin" crc="beb00e07" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="xmqq-5b.bin" crc="05354905" map="00000001"/>
+      <part name="xmqq-5a.bin" crc="bd40215e" map="00000010"/>
+      <part name="xmqq-10b.bin" crc="9fa773ef" map="00000100"/>
+      <part name="xmqq-10a.bin" crc="638d4bc7" map="00001000"/>
+      <part name="xmqq-7e.bin" crc="72c45858" map="00010000"/>
+      <part name="xmqq-7c.bin" crc="d91cda18" map="00100000"/>
+      <part name="xmqq-9h.bin" crc="3cd8594b" map="01000000"/>
+      <part name="xmqq-9f.bin" crc="1ec10bed" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="xmqq-13b.bin" crc="4e8b81a8" offset="0x0" length="0x8000"/>
+    <part name="xmqq-13b.bin" crc="4e8b81a8" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="xmqq-12c.bin" crc="71ac69ad"/>
+    <part name="xmqq-13c.bin" crc="71e29699"/>
+  </rom>
+</misterromdescription>

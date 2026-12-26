@@ -1,0 +1,71 @@
+<misterromdescription>
+  <name>Warriors of Fate (World 921002)</name>
+  <setname>wofr1</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1992</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="10,2C,0A">
+    <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,2C Start/1C Cont.,Free Play" name="Coinage"/>
+    <dip bits="4" ids="Off,On" name="Continue"/>
+    <dip bits="5" ids="Off,On" name="Flip Screen"/>
+    <dip bits="6" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="7" ids="QSound,Mono" name="Sound"/>
+    <dip bits="8,9" ids="3 Players 3 Slots,3 Players 1 Slot,2 Players 1 Slot" name="Play Mode"/>
+    <dip bits="10,12" ids="0 Extra Easy,1 Very Easy,2 Easy,3 Normal,4 Hard,5 Very Hard,6 Extra Hard,7 Hardest" name="Difficulty"/>
+    <dip bits="13,15" ids="1 / Continue 1,2 / Continue 2,3 / Continue 3,4 / Continue 4,1 / Continue 2,2 / Continue 3,3 / Continue 4,4 / Continue 5" name="Lives"/>
+    <dip bits="16,17" ids="None,100000,300000,100k 300k 500k 1M" name="Extend"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), 16 bytes (all 0 here), then the QSound board (128 bytes): flags, Kabuki keys, family and address of the block of the settings EEPROM -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 02 0C 03 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 67 45 23 01 72 30 16 54 51 51 51 01 FA 0A 01</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="wof.zip|wofr1.zip|qsound.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="tk2e_23b.8f" crc="11fb2ed1" map="12"/></interleave>
+    <interleave output="16"><part name="tk2e_22b.7f" crc="479b3f24" map="12"/></interleave>
+    <part repeat="0x300000">00</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="tk2-1m.3a" crc="0d9cb9bf" map="00000021"/>
+      <part name="tk2-3m.5a" crc="45227027" map="00002100"/>
+      <part name="tk2-2m.4a" crc="c5ca2460" map="00210000"/>
+      <part name="tk2-4m.6a" crc="e349551c" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="tk2-5m.7a" crc="291f0f0b" map="00000021"/>
+      <part name="tk2-7m.9a" crc="3edeb949" map="00002100"/>
+      <part name="tk2-6m.8a" crc="1abd14d6" map="00210000"/>
+      <part name="tk2-8m.10a" crc="b27948e3" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- z80: 0xC00000, 0x20000 bytes -->
+    <part name="tk2_qa.5k" crc="c9183a0d" offset="0x0" length="0x8000"/>
+    <part name="tk2_qa.5k" crc="c9183a0d" offset="0x8000" length="0x18000"/>
+    <!-- dsp: 0xC20000, 0x20000 bytes -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" offset="0x0" length="0x2000"/>
+    <part repeat="0x1e000">FF</part>
+    <!-- qsound: 0xC40000, 0x200000 bytes -->
+    <part name="tk2-q1.1k" crc="611268cf"/>
+    <part name="tk2-q2.2k" crc="20f55ca9"/>
+    <part name="tk2-q3.3k" crc="bfcf6f52"/>
+    <part name="tk2-q4.4k" crc="36642e88"/>
+  </rom>
+</misterromdescription>

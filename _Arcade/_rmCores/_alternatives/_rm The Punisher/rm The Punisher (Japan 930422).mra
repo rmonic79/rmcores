@@ -1,0 +1,72 @@
+<misterromdescription>
+  <name>The Punisher (Japan 930422)</name>
+  <setname>punisherj</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1993</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="10,AB,08">
+    <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,2C Start/1C Cont.,Free Play" name="Coinage"/>
+    <dip bits="4" ids="Off,On" name="Continue"/>
+    <dip bits="5" ids="Off,On" name="Flip Screen"/>
+    <dip bits="6" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="7" ids="QSound,Mono" name="Sound"/>
+    <dip bits="8,10" ids="0 Extra Easy,1 Very Easy,2 Easy,3 Normal,4 Hard,5 Very Hard,6 Extra Hard,7 Hardest" name="Difficulty"/>
+    <dip bits="11,12" ids="1,2,3,4" name="Lives"/>
+    <dip bits="13,14" ids="800000,1800000,2800000,None" name="Extend"/>
+    <dip bits="15" ids="Off,On" name="Player Select"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), 16 bytes (all 0 here), then the QSound board (128 bytes): flags, Kabuki keys, family and address of the block of the settings EEPROM -->
+    <part>0E 00 0C FF FF FF FF 12 14 16 08 0A 0C 04 02 20 00 00 FF FF FF 02 0C 00 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 03 21 45 67 24 60 31 75 22 22 22 03 72 DA 0A</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="punisher.zip|punisherj.zip|qsound.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="psj_23.8f" crc="6b2fda52" map="12"/></interleave>
+    <interleave output="16"><part name="psj_22.7f" crc="e01036bc" map="12"/></interleave>
+    <interleave output="16"><part name="psj_21.6f" crc="8affa5a9" map="12"/></interleave>
+    <part repeat="0x280000">00</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="ps_01.3a" crc="77b7ccab" map="00000021"/>
+      <part name="ps_02.4a" crc="0122720b" map="00002100"/>
+      <part name="ps_03.5a" crc="64fa58d4" map="00210000"/>
+      <part name="ps_04.6a" crc="60da42c8" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="ps_05.7a" crc="c54ea839" map="00000021"/>
+      <part name="ps_06.8a" crc="04c5acbd" map="00002100"/>
+      <part name="ps_07.9a" crc="a544f4cc" map="00210000"/>
+      <part name="ps_08.10a" crc="8f02f436" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- z80: 0xC00000, 0x20000 bytes -->
+    <part name="ps_q.5k" crc="49ff4446" offset="0x0" length="0x8000"/>
+    <part name="ps_q.5k" crc="49ff4446" offset="0x8000" length="0x18000"/>
+    <!-- dsp: 0xC20000, 0x20000 bytes -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" offset="0x0" length="0x2000"/>
+    <part repeat="0x1e000">FF</part>
+    <!-- qsound: 0xC40000, 0x200000 bytes -->
+    <part name="ps-q1.1k" crc="31fd8726"/>
+    <part name="ps-q2.2k" crc="980a9eef"/>
+    <part name="ps-q3.3k" crc="0dd44491"/>
+    <part name="ps-q4.4k" crc="bed42f03"/>
+  </rom>
+</misterromdescription>

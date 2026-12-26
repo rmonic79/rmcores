@@ -1,0 +1,94 @@
+<misterromdescription>
+  <name>Street Fighter II - The World Warrior (World 910204, conversion)</name>
+  <setname>sf2en</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1991</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="X,Y,R,A,B,L,Start" names="LP,MP,HP,LK,MK,HK,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>08 07 04 FF FF FF FF 14 12 10 0E 0C 0A 08 14 02 00 00 36 FF FF 06 0A 01 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 7F 00 00 01 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>01 02 00 00 00 00 01 00 FF 1F 01 00 08 02 00 00 00 20 00 00 FF 3F 00 00 02 02 00 00 00 40 00 00</part>
+    <part>FF 4F 00 00 04 02 00 00 00 50 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="sf2.zip|sf2en.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="epr-b-05.12f" crc="bc02c14c" map="01"/>
+      <part name="epr-b-09.12h" crc="1c1266b3" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="epr-b-06.13f" crc="8b8221e6" map="01"/>
+      <part name="epr-b-10.13h" crc="2d42d82a" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="epr-b-03.10f" crc="852e10ec" map="01"/>
+      <part name="epr-b-07.10h" crc="3b075de1" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="epr-b-04.11f" crc="fdd0b5c1" map="01"/>
+      <part name="epr-b-08.11h" crc="db66b127" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="epr-b-18.5e" crc="88f3485a" map="00000001"/>
+      <part name="epr-b-13.5c" crc="63d63e0c" map="00000010"/>
+      <part name="epr-b-24.8h" crc="25ae23bc" map="00000100"/>
+      <part name="epr-b-23.8f" crc="e5819676" map="00001000"/>
+      <part name="epr-b-07.4b" crc="84afb959" map="00010000"/>
+      <part name="epr-b-01.4a" crc="ab21635d" map="00100000"/>
+      <part name="epr-b-10.9b" crc="2ce56f9f" map="01000000"/>
+      <part name="epr-b-04.9a" crc="0ad7fb2b" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="epr-b-19.8e" crc="031525cc" map="00000001"/>
+      <part name="epr-b-14.8c" crc="c97046a5" map="00000010"/>
+      <part name="epr-b-21.10e" crc="acbbdb09" map="00000100"/>
+      <part name="epr-b-16.10c" crc="fa6f32d9" map="00001000"/>
+      <part name="epr-b-08.7b" crc="14756473" map="00010000"/>
+      <part name="epr-b-02.7a" crc="ee3d878a" map="00100000"/>
+      <part name="epr-b-11.11b" crc="dbbfd400" map="01000000"/>
+      <part name="epr-b-05.11a" crc="37635e97" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="epr-b-20.9e" crc="27cae573" map="00000001"/>
+      <part name="epr-b-15.9c" crc="14e46ab1" map="00000010"/>
+      <part name="epr-b-22.11e" crc="f241f0c7" map="00000100"/>
+      <part name="epr-b-17.11c" crc="f187086b" map="00001000"/>
+      <part name="epr-b-09.8b" crc="4894aa8f" map="00010000"/>
+      <part name="epr-b-03.8a" crc="e8877e9d" map="00100000"/>
+      <part name="epr-b-12.12b" crc="c9d4ed76" map="01000000"/>
+      <part name="epr-b-06.12a" crc="67dcc295" map="10000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="27c512.13b" crc="a4823a1b" offset="0x0" length="0x8000"/>
+    <part name="27c512.13b" crc="a4823a1b" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="epr-b-01.12c" crc="7f162009"/>
+    <part name="epr-b-02.13c" crc="beade53f"/>
+  </rom>
+</misterromdescription>

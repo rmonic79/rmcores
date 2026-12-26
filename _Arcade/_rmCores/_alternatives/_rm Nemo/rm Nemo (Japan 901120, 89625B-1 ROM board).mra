@@ -1,0 +1,86 @@
+<misterromdescription>
+  <name>Nemo (Japan 901120, 89625B-1 ROM board)</name>
+  <setname>nemoja</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="11,12" ids="Minimum,Maximum,?,Medium" name="Life Bar"/>
+    <dip bits="16,17" ids="4,3,1,2" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>0E 05 04 FF FF FF FF 02 04 06 08 0A 0C 04 02 20 00 00 FF FF FF 06 0A 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 04 00 00 00 00 00 00 00 FF 3F 00 00</part>
+    <part>02 00 00 00 00 40 00 00 FF 47 00 00 01 00 00 00 00 48 00 00 FF 67 00 00 04 00 00 00 00 48 00 00</part>
+    <part>FF 67 00 00 08 00 00 00 00 68 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="nemo.zip|nemoja.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="nmj_36a.12f" crc="daeceabb" map="01"/>
+      <part name="nmj_42a.12h" crc="55024740" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="nmj_37a.13f" crc="619068b6" map="01"/>
+      <part name="nmj_43a.13h" crc="a948a53b" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="nm_34.10f" crc="5737feed" map="01"/>
+      <part name="nm_40.10h" crc="8a4099f3" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="nm_35.11f" crc="bd11a7f8" map="01"/>
+      <part name="nm_41.11h" crc="6309603d" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="nm_09.4b" crc="9d60d286" map="00000001"/>
+      <part name="nm_01.4a" crc="8a83f7c4" map="00000010"/>
+      <part name="nm_13.9b" crc="a4909fe0" map="00000100"/>
+      <part name="nm_05.9a" crc="16db1e61" map="00001000"/>
+      <part name="nm_24.5e" crc="3312c648" map="00010000"/>
+      <part name="nm_17.5c" crc="ccfc50e2" map="00100000"/>
+      <part name="nm_38.8h" crc="ae98a997" map="01000000"/>
+      <part name="nm_32.8f" crc="b3704dde" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="nm_10.5b" crc="33c1388c" map="00000001"/>
+      <part name="nm_02.5a" crc="84c69469" map="00000010"/>
+      <part name="nm_14.10b" crc="66612270" map="00000100"/>
+      <part name="nm_06.10a" crc="8b9bcf95" map="00001000"/>
+      <part name="nm_25.7e" crc="acfc84d2" map="00010000"/>
+      <part name="nm_18.7c" crc="4347deed" map="00100000"/>
+      <part name="nm_39.9h" crc="6a274ecd" map="01000000"/>
+      <part name="nm_33.9f" crc="c469dc74" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="nm_23.13b" crc="8d3c5a42" offset="0x0" length="0x8000"/>
+    <part name="nm_23.13b" crc="8d3c5a42" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="nm_30.12c" crc="bab333d4"/>
+    <part name="nm_31.13c" crc="2650a0a8"/>
+  </rom>
+</misterromdescription>

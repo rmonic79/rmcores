@@ -1,0 +1,66 @@
+<misterromdescription>
+  <name>Magic Sword - Heroic Fantasy (World 900725)</name>
+  <setname>msword</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,BC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,4 (Normal),3,2,1 (Easiest)" name="Player's vitality consumption"/>
+    <dip bits="11,13" ids="8 (Hardest),7,6,5,1 (Easiest),2,3,4 (Normal)" name="Enemy's vitality and attacking power"/>
+    <dip bits="14" ids="On,Off" name="Stage Select"/>
+    <dip bits="16,17" ids="1,4 (3 when continue),3 (2 when continue),2" name="Vitality Packs"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>2E 03 04 FF FF FF FF 22 24 26 28 2A 2C 20 02 04 00 00 FF FF FF 04 0A 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 02 00 00 00 00 40 00 00 FF 4F 00 00</part>
+    <part>04 00 00 00 00 50 00 00 FF 6F 00 00 08 00 00 00 00 70 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="msword.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="mse_30.11f" crc="03fc8dbc" map="01"/>
+      <part name="mse_35.11h" crc="d5bf66cd" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="mse_31.12f" crc="30332bcf" map="01"/>
+      <part name="mse_36.12h" crc="8f7d6ce9" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="ms-32m.8h" crc="2475ddfc" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="ms-5m.7a" crc="c00fe7e2" map="00000021"/>
+      <part name="ms-7m.9a" crc="4ccacac5" map="00002100"/>
+      <part name="ms-1m.3a" crc="0d2bbe00" map="00210000"/>
+      <part name="ms-3m.5a" crc="3a1a5bf4" map="21000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="ms_09.12b" crc="57b29519" offset="0x0" length="0x8000"/>
+    <part name="ms_09.12b" crc="57b29519" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="ms_18.11c" crc="fb64e90d"/>
+    <part name="ms_19.12c" crc="74f892b9"/>
+  </rom>
+</misterromdescription>

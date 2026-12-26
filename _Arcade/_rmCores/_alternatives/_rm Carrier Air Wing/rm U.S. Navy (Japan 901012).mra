@@ -1,0 +1,85 @@
+<misterromdescription>
+  <name>U.S. Navy (Japan 901012)</name>
+  <setname>cawingj</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Shot,Special Weapon,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,4 (Normal),3,2,1 (Easiest)" name="Difficulty Level (Enemy's Strength)"/>
+    <dip bits="11,12" ids="Hardest,Hard,Easy,Normal" name="Difficulty Level (Player's Strength)"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>00 06 04 FF FF FF FF 0C 0A 08 06 04 02 10 0A 0A 00 00 FF FF FF 07 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 2F 00 00 04 00 00 00 00 00 00 00 FF 2F 00 00</part>
+    <part>08 00 00 00 00 30 00 00 FF 3F 00 00 08 01 00 00 00 40 00 00 FF 4F 00 00 02 01 00 00 00 50 00 00</part>
+    <part>FF 57 00 00 01 01 00 00 00 58 00 00 FF 7F 00 00 04 01 00 00 00 58 00 00 FF 7F 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="cawing.zip|cawingj.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="caj_36a.12f" crc="91fceacd" map="01"/>
+      <part name="caj_42a.12h" crc="039f8362" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="caj_37a.13f" crc="e5b75caf" map="01"/>
+      <part name="caj_43a.13h" crc="c73fd713" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="caj_34.10f" crc="51ea57f4" map="01"/>
+      <part name="caj_40.10h" crc="2ab71ae1" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="caj_35.11f" crc="01d71973" map="01"/>
+      <part name="caj_41.11h" crc="3a43b538" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="caj_09.4b" crc="41b0f9a6" map="00000001"/>
+      <part name="caj_01.4a" crc="1002d0b8" map="00000010"/>
+      <part name="caj_13.9b" crc="6f3948b2" map="00000100"/>
+      <part name="caj_05.9a" crc="207373d7" map="00001000"/>
+      <part name="caj_24.5e" crc="e356aad7" map="00010000"/>
+      <part name="caj_17.5c" crc="540f2fd8" map="00100000"/>
+      <part name="caj_38.8h" crc="2464d4ab" map="01000000"/>
+      <part name="caj_32.8f" crc="9b5836b3" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="caj_10.5b" crc="bf8a5f52" map="00000001"/>
+      <part name="caj_02.5a" crc="125b018d" map="00000010"/>
+      <part name="caj_14.10b" crc="8458e7d7" map="00000100"/>
+      <part name="caj_06.10a" crc="cf80e164" map="00001000"/>
+      <part name="caj_25.7e" crc="cdd0204d" map="00010000"/>
+      <part name="caj_18.7c" crc="29c1d4b1" map="00100000"/>
+      <part name="caj_39.9h" crc="eea23b67" map="01000000"/>
+      <part name="caj_33.9f" crc="dde3891f" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="caj_23.13b" crc="96fe7485" offset="0x0" length="0x8000"/>
+    <part name="caj_23.13b" crc="96fe7485" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="caj_30.12c" crc="4a613a2c"/>
+    <part name="caj_31.13c" crc="74584493"/>
+  </rom>
+</misterromdescription>

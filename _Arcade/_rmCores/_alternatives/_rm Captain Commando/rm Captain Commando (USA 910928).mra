@@ -1,0 +1,68 @@
+<misterromdescription>
+  <name>Captain Commando (USA 910928)</name>
+  <setname>captcommu</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1991</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,F4,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,4 (Normal),3,2,1 (Easiest)" name="Difficulty 1"/>
+    <dip bits="11,12" ids="Hardest,Hard,Normal,Easy" name="Difficulty 2"/>
+    <dip bits="14,15" ids="4 Players,1 Players,3 Players,2 Players" name="Play Mode"/>
+    <dip bits="16,17" ids="1,4,3,2" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>FF 00 00 06 04 02 00 20 2E 2C 2A 28 30 20 12 12 00 00 36 38 34 06 0A 02 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 7F 00 00 04 00 00 00 00 00 00 00 FF 7F 00 00</part>
+    <part>01 01 00 00 00 80 00 00 FF FF 00 00 02 01 00 00 00 80 00 00 FF FF 00 00 04 01 00 00 00 80 00 00</part>
+    <part>FF FF 00 00 08 01 00 00 00 80 00 00 FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="captcomm.zip|captcommu.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="ccu_23b.8f" crc="03da44fd" map="12"/></interleave>
+    <interleave output="16"><part name="ccu_22c.7f" crc="9b82a052" map="12"/></interleave>
+    <interleave output="16">
+      <part name="ccu_24b.9e" crc="84ff99b2" map="01"/>
+      <part name="ccu_28b.9f" crc="fbcec223" map="10"/>
+    </interleave>
+    <part repeat="0x2c0000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="cc-5m.3a" crc="7261d8ba" map="00000021"/>
+      <part name="cc-7m.5a" crc="6a60f949" map="00002100"/>
+      <part name="cc-1m.4a" crc="00637302" map="00210000"/>
+      <part name="cc-3m.6a" crc="cc87cf61" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="cc-6m.7a" crc="28718bed" map="00000021"/>
+      <part name="cc-8m.9a" crc="d4acc53a" map="00002100"/>
+      <part name="cc-2m.8a" crc="0c69f151" map="00210000"/>
+      <part name="cc-4m.10a" crc="1f9ebb97" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="ccu_09.11a" crc="698e8b58" offset="0x0" length="0x8000"/>
+    <part name="ccu_09.11a" crc="698e8b58" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="ccu_18.11c" crc="6de2c2db"/>
+    <part name="ccu_19.12c" crc="b99091ae"/>
+  </rom>
+</misterromdescription>

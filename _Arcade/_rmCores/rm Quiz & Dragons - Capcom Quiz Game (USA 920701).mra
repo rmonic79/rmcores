@@ -1,0 +1,67 @@
+<misterromdescription>
+  <name>Quiz &amp; Dragons - Capcom Quiz Game (USA 920701)</name>
+  <setname>qad</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1992</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="X,Y,R,A,Start" names="Answer 1,Answer 2,Answer 3,Answer 4,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,F4,FF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="?,?,Hardest,Hard,Normal,Easy,Easiest,?" name="Difficulty"/>
+    <dip bits="11,12" ids="Hardest,Hard,Normal,Easy" name="Wisdom (questions to win game)"/>
+    <dip bits="13,15" ids="?,?,?,1,2,3,4,5" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>FF 00 00 FF FF FF FF 2C FF FF FF FF 12 14 02 14 00 00 36 FF FF 04 0C 04 00 40 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 02 00 00 00 00 00 00 00 FF 3F 00 00</part>
+    <part>04 00 00 00 00 00 00 00 FF 3F 00 00 08 00 00 00 00 00 00 00 FF 3F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="qad.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="qdu_36a.12f" crc="de9c24a0" map="01"/>
+      <part name="qdu_42a.12h" crc="cfe36f0c" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="qdu_37a.13f" crc="10d22320" map="01"/>
+      <part name="qdu_43a.13h" crc="15e6beb9" map="10"/>
+    </interleave>
+    <part repeat="0x380000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="qd_09.4b" crc="8c3f9f44" map="00000001"/>
+      <part name="qd_01.4a" crc="f688cf8f" map="00000010"/>
+      <part name="qd_13.9b" crc="afbd551b" map="00000100"/>
+      <part name="qd_05.9a" crc="c3db0910" map="00001000"/>
+      <part name="qd_24.5e" crc="2f1bd0ec" map="00010000"/>
+      <part name="qd_17.5c" crc="a812f9e2" map="00100000"/>
+      <part name="qd_38.8h" crc="ccdddd1f" map="01000000"/>
+      <part name="qd_32.8f" crc="a8d295d3" map="10000000"/>
+    </interleave>
+    <part repeat="0x700000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="qd_23.13b" crc="cfb5264b" offset="0x0" length="0x8000"/>
+    <part name="qd_23.13b" crc="cfb5264b" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="qdu_30.12c" crc="f190da84"/>
+    <part name="qdu_31.13c" crc="b7583f73"/>
+  </rom>
+</misterromdescription>

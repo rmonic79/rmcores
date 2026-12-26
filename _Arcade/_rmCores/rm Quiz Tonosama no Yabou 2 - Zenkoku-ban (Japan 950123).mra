@@ -1,0 +1,77 @@
+<misterromdescription>
+  <name>Quiz Tonosama no Yabou 2 - Zenkoku-ban (Japan 950123)</name>
+  <setname>qtono2j</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1995</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="X,Y,R,A,Start" names="Answer 1,Answer 2,Answer 3,Answer 4,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,DF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="13,15" ids="?,?,?,1,2,4,5,3" name="Lives"/>
+    <dip bits="17" ids="On,Off" name="Infinite Lives (Cheat)"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 36 38 34 03 0C 04 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 00 00 00 1F 00 00 00 00 00 00 00 FF 7F 00 00 1F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>1F 02 00 00 00 00 01 00 FF 7F 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="qtono2j.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="tn2j_30.11e" crc="9226eb5e" map="01"/>
+      <part name="tn2j_37.11f" crc="d1d30da1" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="tn2j_31.12e" crc="015e6a8a" map="01"/>
+      <part name="tn2j_38.12f" crc="1f139bcc" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="tn2j_28.9e" crc="86d27f71" map="01"/>
+      <part name="tn2j_35.9f" crc="7a1ab87d" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="tn2j_29.10e" crc="9c384e99" map="01"/>
+      <part name="tn2j_36.10f" crc="4c4b2a0a" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="tn2-02m.4a" crc="f2016a34" map="00000021"/>
+      <part name="tn2-04m.6a" crc="094e0fb1" map="00002100"/>
+      <part name="tn2-01m.3a" crc="cb950cf9" map="00210000"/>
+      <part name="tn2-03m.5a" crc="18a5bf59" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="tn2-11m.4c" crc="d0edd30b" map="00000021"/>
+      <part name="tn2-13m.6c" crc="426621c3" map="00002100"/>
+      <part name="tn2-10m.3c" crc="a34ece70" map="00210000"/>
+      <part name="tn2-12m.5c" crc="e04ff2f4" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="tn2j_09.12a" crc="e464b969" offset="0x0" length="0x8000"/>
+    <part name="tn2j_09.12a" crc="e464b969" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="tn2j_18.11c" crc="a40bf9a7"/>
+    <part name="tn2j_19.12c" crc="5b3b931e"/>
+  </rom>
+</misterromdescription>

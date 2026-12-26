@@ -1,0 +1,71 @@
+<misterromdescription>
+  <name>Rockman - The Power Battle (CPS1, Japan 950922)</name>
+  <setname>rockmanj</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1995</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Fire,Jump,Weapon Change,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FE,FF">
+    <dip bits="5,6" ids="?,1; Common,2; Individual,2; Common" name="Coin slots"/>
+    <dip bits="8,9" ids="Hardest,Hard,Normal,Easy" name="Difficulty"/>
+    <dip bits="10,11" ids="60,70,90,100" name="Time"/>
+    <dip bits="16" ids="On,Off" name="Flip Screen"/>
+    <dip bits="17" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="18" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 04 0C 00 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 80 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>0F 02 00 00 00 00 01 00 FF 7F 01 00 0F 03 00 00 00 80 01 00 FF FF 01 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="megaman.zip|rockmanj.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="rcm_23a.8f" crc="efd96cb2" map="12"/></interleave>
+    <interleave output="16"><part name="rcm_22a.7f" crc="8729a689" map="12"/></interleave>
+    <interleave output="16"><part name="rcm_21a.6f" crc="517ccde2" map="12"/></interleave>
+    <part repeat="0x280000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="rcm_01.3a" crc="6ecdf13f" map="00000021"/>
+      <part name="rcm_02.4a" crc="944d4f0f" map="00002100"/>
+      <part name="rcm_03.5a" crc="36f3073c" map="00210000"/>
+      <part name="rcm_04.6a" crc="54e622ff" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="rcm_05.7a" crc="5dd131fd" map="00000021"/>
+      <part name="rcm_06.8a" crc="f0faf813" map="00002100"/>
+      <part name="rcm_07.9a" crc="826de013" map="00210000"/>
+      <part name="rcm_08.10a" crc="fbff64cf" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="rcm_10.3c" crc="4dc8ada9" map="00000021"/>
+      <part name="rcm_11.4c" crc="f2b9ee06" map="00002100"/>
+      <part name="rcm_12.5c" crc="fed5f203" map="00210000"/>
+      <part name="rcm_13.6c" crc="5069d4a9" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="rcm_14.7c" crc="303be3bd" map="00000021"/>
+      <part name="rcm_15.8c" crc="4f2d372f" map="00002100"/>
+      <part name="rcm_16.9c" crc="93d97fde" map="00210000"/>
+      <part name="rcm_17.10c" crc="92371042" map="21000000"/>
+    </interleave>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="rcm_09.12a" crc="9632d6ef" offset="0x0" length="0x8000"/>
+    <part name="rcm_09.12a" crc="9632d6ef" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="rcm_18.11c" crc="80f1f8aa"/>
+    <part name="rcm_19.12c" crc="f257dbe1"/>
+  </rom>
+</misterromdescription>

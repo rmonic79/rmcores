@@ -1,0 +1,70 @@
+<misterromdescription>
+  <name>Pnickies (Japan 940608)</name>
+  <setname>pnickj</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1994</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Rotate Left,Rotate Right,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,DF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="3" ids="2,1" name="Coin Slots"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="14,15" ids="7 Games Match,5 Games Match,3 Games Match,1 Game Match" name="Vs Play Mode"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 03 0C 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 FF 0F 00 00 05 00 00 00 00 10 00 00 FF 5F 00 00</part>
+    <part>08 00 00 00 00 60 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="pnickj.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="pnij_36.12f" crc="2d4ffb2b" map="01"/>
+      <part name="pnij_42.12h" crc="c085dfaf" map="10"/>
+    </interleave>
+    <part repeat="0x3c0000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="pnij_09.4b" crc="48177b0a" map="00000001"/>
+      <part name="pnij_01.4a" crc="01a0f311" map="00000010"/>
+      <part name="pnij_13.9b" crc="406451b0" map="00000100"/>
+      <part name="pnij_05.9a" crc="8c515dc0" map="00001000"/>
+      <part name="pnij_26.5e" crc="e2af981e" map="00010000"/>
+      <part name="pnij_18.5c" crc="f17a0e56" map="00100000"/>
+      <part name="pnij_38.8h" crc="eb75bd8c" map="01000000"/>
+      <part name="pnij_32.8f" crc="84560bef" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="pnij_10.5b" crc="c2acc171" map="00000001"/>
+      <part name="pnij_02.5a" crc="0e21fc33" map="00000010"/>
+      <part name="pnij_14.10b" crc="7fe59b19" map="00000100"/>
+      <part name="pnij_06.10a" crc="79f4bfe3" map="00001000"/>
+      <part name="pnij_27.7e" crc="83d5cb0e" map="00010000"/>
+      <part name="pnij_19.7c" crc="af08b230" map="00100000"/>
+      <part name="pnij_39.9h" crc="70fbe579" map="01000000"/>
+      <part name="pnij_33.9f" crc="3ed2c680" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="pnij_17.13b" crc="e86f787a" offset="0x0" length="0x8000"/>
+    <part name="pnij_17.13b" crc="e86f787a" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="pnij_24.12c" crc="5092257d"/>
+    <part name="pnij_25.13c" crc="22109aaa"/>
+  </rom>
+</misterromdescription>

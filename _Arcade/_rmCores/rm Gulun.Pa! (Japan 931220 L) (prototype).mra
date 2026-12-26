@@ -1,0 +1,55 @@
+<misterromdescription>
+  <name>Gulun.Pa! (Japan 931220 L) (prototype)</name>
+  <setname>gulunpa</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1993</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Rotate Left,Rotate Right,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FF,DF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="3,4" ids="2; Common,2; Common (duplicate 2),2; Common (duplicate 1),1; Common" name="Coin slots"/>
+    <dip bits="8,10" ids="8 Hardest,7 Very Hard,6 Hard,5 Medium Hard,4 Medium,3 Easy,2 Very Easy,1 Easiest" name="Difficulty"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 04 0A 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 FF 7F 00 00 08 00 00 00 00 40 00 00 FF 5F 00 00</part>
+    <part>04 00 00 00 00 20 00 00 FF 3F 00 00 01 00 00 00 00 60 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="gulunpa.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="26" crc="f30ffa29" map="01"/>
+      <part name="30" crc="5d35f737" map="10"/>
+    </interleave>
+    <part repeat="0x3c0000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="1" crc="b55e648f" map="00000021"/>
+      <part name="2" crc="ad033bce" map="00002100"/>
+      <part name="3" crc="36c3951a" map="00210000"/>
+      <part name="4" map="21000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="9" crc="15afd06f" offset="0x0" length="0x8000"/>
+    <part name="9" crc="15afd06f" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="18" crc="9997a34f"/>
+    <part name="19" crc="e95270ac"/>
+  </rom>
+</misterromdescription>

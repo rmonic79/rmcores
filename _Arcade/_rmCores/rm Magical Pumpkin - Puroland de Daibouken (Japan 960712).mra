@@ -1,0 +1,67 @@
+<misterromdescription>
+  <name>Magical Pumpkin - Puroland de Daibouken (Japan 960712)</name>
+  <setname>mpumpkin</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1996</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Kitty,Keroppi,Badtz-Maru,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="BE,FB,FF">
+    <dip bits="0,1" ids="4C/1C,3C/1C,1C/1C,2C/1C" name="Coinage"/>
+    <dip bits="8,9" ids="Off,Every 4,Every 2,On" name="Demo Sounds"/>
+    <dip bits="10" ids="Not Used,Used" name="Prize Mode"/>
+    <dip bits="11" ids="On,Off" name="Credit Mode"/>
+    <dip bits="12" ids="2,3" name="Max Stage"/>
+    <dip bits="13" ids="On,Off" name="Card Check"/>
+    <dip bits="17" ids="On,Off" name="Body Check"/>
+    <dip bits="19" ids="On,Off" name="Screen Stop"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="23" ids="On,Off" name="Service Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 04 0A 05 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 80 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>0F 02 00 00 00 00 01 00 FF 7F 01 00 0F 03 00 00 00 80 01 00 FF FF 01 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="mpumpkin.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="mpa_23.8f" crc="38b9883a" map="12"/></interleave>
+    <part repeat="0x380000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="mpa_01.3a" crc="7c8c0c22" map="00000021"/>
+      <part name="mpa_02.4a" crc="23f95339" map="00002100"/>
+      <part name="mpa_03.5a" crc="107842a6" map="00210000"/>
+      <part name="mpa_04.6a" crc="fce457ae" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="mpa_05.7a" crc="ba8f3585" map="00000021"/>
+      <part name="mpa_06.8a" crc="037f20cc" map="00002100"/>
+      <part name="mpa_07.9a" crc="ba8f3585" map="00210000"/>
+      <part name="mpa_08.10a" crc="037f20cc" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="mpa_10.3c" crc="870f3a2a" map="00000021"/>
+      <part name="mpa_11.4c" crc="8923fc3a" map="00002100"/>
+      <part name="mpa_12.5c" crc="87b88629" map="00210000"/>
+      <part name="mpa_13.6c" crc="a09a6acf" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="mpa_09.12a" crc="0b5b1b72" offset="0x0" length="0x8000"/>
+    <part name="mpa_09.12a" crc="0b5b1b72" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="mpa_18.11c" crc="cef6d39e"/>
+    <part name="mpa_19.12c" crc="24947f8e"/>
+  </rom>
+</misterromdescription>

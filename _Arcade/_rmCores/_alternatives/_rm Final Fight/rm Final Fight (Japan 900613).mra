@@ -1,0 +1,87 @@
+<misterromdescription>
+  <name>Final Fight (Japan 900613)</name>
+  <setname>ffightj4</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1989</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Attack,Jump,Escape Grab,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,F4,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="Hardest,Harder,Hard,Medium,Normal,Easy,Easier,Easiest" name="Difficulty Level 1"/>
+    <dip bits="11,12" ids="Hardest,Hard,Normal,Easy" name="Difficulty Level 2"/>
+    <dip bits="13,14" ids="None,100k and every 200k,200k,100k" name="Bonus Life"/>
+    <dip bits="16,17" ids="1,4,3,2" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>20 05 00 FF FF FF FF 28 2A 2C 2E 30 32 02 08 20 14 14 FF FF FF 05 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 01 01 00 00 00 40 00 00 FF 43 00 00</part>
+    <part>02 01 00 00 00 44 00 00 FF 4B 00 00 08 01 00 00 00 4C 00 00 FF 5F 00 00 04 01 00 00 00 60 00 00</part>
+    <part>FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="ffight.zip|ffightj4.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="ff_36.12f" crc="ed988977" map="01"/>
+      <part name="ffj_42.12h" crc="07bf1c21" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ff_37.13f" crc="dba5a476" map="01"/>
+      <part name="ffj_43.13h" crc="fbeca028" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ff_34.10f" crc="0c8dc3fc" map="01"/>
+      <part name="ffj_40.10h" crc="8075bab9" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ff_35.11f" crc="4a934121" map="01"/>
+      <part name="ffj_41.11h" crc="2af68154" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="ff_09.4b" crc="5b116d0d" map="00000001"/>
+      <part name="ff_01.4a" crc="815b1797" map="00000010"/>
+      <part name="ff_13.9b" crc="8721a7da" map="00000100"/>
+      <part name="ff_05.9a" crc="d0fcd4b5" map="00001000"/>
+      <part name="ff_24.5e" crc="a1ab607a" map="00010000"/>
+      <part name="ff_17.5c" crc="2dc18cf4" map="00100000"/>
+      <part name="ffj_38.8h" crc="6535a57f" map="01000000"/>
+      <part name="ff_32.8f" crc="c8bc4a57" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="ff_10.5b" crc="624a924a" map="00000001"/>
+      <part name="ff_02.5a" crc="5d91f694" map="00000010"/>
+      <part name="ff_14.10b" crc="0a2e9101" map="00000100"/>
+      <part name="ff_06.10a" crc="1c18f042" map="00001000"/>
+      <part name="ff_25.7e" crc="6e8181ea" map="00010000"/>
+      <part name="ff_18.7c" crc="b19ede59" map="00100000"/>
+      <part name="ffj_39.9h" crc="9416b477" map="01000000"/>
+      <part name="ff_33.9f" crc="7369fa07" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="ff_23.13b" crc="b8367eb5" offset="0x0" length="0x8000"/>
+    <part name="ff_23.13b" crc="b8367eb5" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="ff_30.12c" crc="375c66e7"/>
+    <part name="ff_31.13c" crc="1ef137f9"/>
+  </rom>
+</misterromdescription>

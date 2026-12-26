@@ -1,0 +1,104 @@
+<misterromdescription>
+  <name>Dynasty Wars (USA, B-Board 88622B-3)</name>
+  <setname>dynwara</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1989</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Attack Left,Attack Right,Tactics,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FF,FF">
+    <dip bits="0,2" ids="2 Coins/1 Credit (1 to continue),4C/1C,3C/1C,2C/1C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="2 Coins/1 Credit (1 to continue),4C/1C,3C/1C,2C/1C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="7" ids="On,Off" name="Free Play"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,1 (Easiest),2,3,4 (Normal)" name="Difficulty"/>
+    <dip bits="16" ids="On,Off" name="Freeze"/>
+    <dip bits="17" ids="On,Off" name="Turbo Mode"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>20 02 00 FF FF FF FF 2C 2A 28 26 24 22 02 04 08 00 00 FF FF FF 05 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 40 00 00 00 40 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 01 01 00 00 00 40 00 00 FF 5F 00 00</part>
+    <part>02 01 00 00 00 60 00 00 FF 7F 00 00 08 02 00 00 00 00 00 00 FF 3F 00 00 04 03 00 00 00 40 00 00</part>
+    <part>FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="dynwar.zip|dynwara.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="tke_36.12f" crc="895991d1" map="01"/>
+      <part name="tke_42.12h" crc="c898d2e8" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="tke_37.13f" crc="b228d58c" map="01"/>
+      <part name="tke_43.13h" crc="1a14375a" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="34.10f" crc="8f663d00" map="01"/>
+      <part name="40.10h" crc="1586dbf3" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="35.11f" crc="9db93d7a" map="01"/>
+      <part name="41.11h" crc="1aae69a4" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="09.4b" crc="c3e83c69" map="00000001"/>
+      <part name="01.4a" crc="187b2886" map="00000010"/>
+      <part name="13.9b" crc="0273d87d" map="00000100"/>
+      <part name="05.9a" crc="339378b8" map="00001000"/>
+      <part name="24.5e" crc="c6909b6f" map="00010000"/>
+      <part name="17.5c" crc="2e2f8320" map="00100000"/>
+      <part name="38.8h" crc="cd7923ed" map="01000000"/>
+      <part name="32.8f" crc="21a0a453" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="10.5b" crc="ff28f8d0" map="00000001"/>
+      <part name="02.5a" crc="cc83c02f" map="00000010"/>
+      <part name="14.10b" crc="58d9b32f" map="00000100"/>
+      <part name="06.10a" crc="6f9edd75" map="00001000"/>
+      <part name="25.7e" crc="152ea74a" map="00010000"/>
+      <part name="18.7c" crc="1833f932" map="00100000"/>
+      <part name="39.9h" crc="bc09b360" map="01000000"/>
+      <part name="33.9f" crc="89de1533" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="11.7b" crc="29eaf490" map="00000001"/>
+      <part name="03.7a" crc="7bf51337" map="00000010"/>
+      <part name="15.11b" crc="d36cdb91" map="00000100"/>
+      <part name="07.11a" crc="e04af054" map="00001000"/>
+      <part name="26.8e" crc="07fc714b" map="00010000"/>
+      <part name="19.8c" crc="7114e5c6" map="00100000"/>
+      <part name="28.10e" crc="af62bf07" map="01000000"/>
+      <part name="21.10c" crc="523f462a" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="12.8b" crc="38652339" map="00000001"/>
+      <part name="04.8a" crc="4951bc0f" map="00000010"/>
+      <part name="16.12b" crc="381608ae" map="00000100"/>
+      <part name="08.12a" crc="b475d4e9" map="00001000"/>
+      <part name="27.9e" crc="a27e81fa" map="00010000"/>
+      <part name="20.9c" crc="002796dc" map="00100000"/>
+      <part name="29.11e" crc="6b41f82d" map="01000000"/>
+      <part name="22.11c" crc="52145369" map="10000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="23.13c" crc="b3b79d4f" offset="0x0" length="0x8000"/>
+    <part name="23.13c" crc="b3b79d4f" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="tke_30.12e" crc="ac6e307d"/>
+    <part name="tke_31.13e" crc="068741db"/>
+  </rom>
+</misterromdescription>

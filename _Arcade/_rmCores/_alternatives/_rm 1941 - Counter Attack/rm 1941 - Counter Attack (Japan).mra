@@ -1,0 +1,88 @@
+<misterromdescription>
+  <name>1941 - Counter Attack (Japan)</name>
+  <setname>1941j</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>vertical (cw)</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Shot,Loop,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="11,12" ids="More Quickly,Quickly,Slowly,More Slowly" name="Level Up Timer"/>
+    <dip bits="13,14" ids="Very Fast,Fast,Slow,Very Slow" name="Bullet's Speed"/>
+    <dip bits="15" ids="4 Bars,3 Bars" name="Initial Vitality"/>
+    <dip bits="16" ids="Off,On" name="Throttle Game Speed"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars, the players (7) and 7 reserved -->
+    <part>20 05 00 FF FF FF FF 28 2A 2C 2E 30 32 02 08 20 14 14 FF FF FF 04 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 1F 00 00 08 00 00 00 00 20 00 00 FF 3F 00 00</part>
+    <part>02 01 00 00 00 40 00 00 FF 47 00 00 04 01 00 00 00 48 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>03 00 30 14 80 00 1C 14 02 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="1941.zip|1941j.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="41_36.12f" crc="7fbd42ab" map="01"/>
+      <part name="41_42.12h" crc="c7781f89" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="41_37.13f" crc="c6464b0b" map="01"/>
+      <part name="41_43.13h" crc="440fc0b5" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="41_34.10f" crc="b5f341ec" map="01"/>
+      <part name="41_40.10h" crc="3979837d" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="41_35.11f" crc="95cc979a" map="01"/>
+      <part name="41_41.11h" crc="57496819" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="41_09.4b" crc="be1b6bc2" map="00000001"/>
+      <part name="41_01.4a" crc="d8946fc1" map="00000010"/>
+      <part name="41_13.9b" crc="2e06d0ec" map="00000100"/>
+      <part name="41_05.9a" crc="d8ba28e0" map="00001000"/>
+      <part name="41_24.5e" crc="5aa43cee" map="00010000"/>
+      <part name="41_17.5c" crc="bbeff902" map="00100000"/>
+      <part name="41_38.8h" crc="8889c0aa" map="01000000"/>
+      <part name="41_32.8f" crc="f0168249" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="41_10.5b" crc="b7eb6a6d" map="00000001"/>
+      <part name="41_02.5a" crc="802e8153" map="00000010"/>
+      <part name="41_14.10b" crc="5a33f676" map="00000100"/>
+      <part name="41_06.10a" crc="4e53650b" map="00001000"/>
+      <part name="41_25.7e" crc="94add360" map="00010000"/>
+      <part name="41_18.7c" crc="a5e1c1f3" map="00100000"/>
+      <part name="41_39.9h" crc="5b5c3949" map="01000000"/>
+      <part name="41_33.9f" crc="7a31b0e2" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="41_23.13b" crc="0f9d8527" offset="0x0" length="0x8000"/>
+    <part name="41_23.13b" crc="0f9d8527" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="41_30.12c" crc="d1f15aeb"/>
+    <part name="41_31.13c" crc="15aec3a6"/>
+  </rom>
+</misterromdescription>

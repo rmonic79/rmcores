@@ -1,0 +1,73 @@
+<misterromdescription>
+  <name>Cadillacs and Dinosaurs (World 930201)</name>
+  <setname>dino</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1993</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="90,AC,0C">
+    <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,2C Start/1C Cont.,Free Play" name="Coinage"/>
+    <dip bits="4" ids="Off,On" name="Continue"/>
+    <dip bits="5" ids="Off,On" name="Flip Screen"/>
+    <dip bits="6" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="7" ids="Mono,QSound" name="Sound"/>
+    <dip bits="8,9" ids="3 Players 3 Slots,3 Players 1 Slot,2 Players 1 Slot" name="Play Mode"/>
+    <dip bits="10,12" ids="0 Extra Easy,1 Very Easy,2 Easy,3 Normal,4 Hard,5 Very Hard,6 Extra Hard,7 Hardest" name="Difficulty"/>
+    <dip bits="13,14" ids="0 Easy,1 Normal,2 Hard,3 Very Hard" name="Difficulty 2"/>
+    <dip bits="15,16" ids="1,2,3,4" name="Lives"/>
+    <dip bits="17,18" ids="None,300k then 700k,500k then 1M,1M only" name="Extend"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), 16 bytes (all 0 here), then the QSound board (128 bytes): flags, Kabuki keys, family and address of the block of the settings EEPROM -->
+    <part>FF 00 00 FF FF FF FF 0A 0C 0E 00 02 04 16 16 16 00 00 FF FF FF 02 0C 03 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 10 32 54 76 57 13 60 24 43 43 43 02 F4 CB 0A</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="dino.zip|qsound.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="cde_23a.8f" crc="8f4e585e" map="12"/></interleave>
+    <interleave output="16"><part name="cde_22a.7f" crc="9278aa12" map="12"/></interleave>
+    <interleave output="16"><part name="cde_21a.6f" crc="66d23de2" map="12"/></interleave>
+    <part repeat="0x280000">00</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="cd-1m.3a" crc="8da4f917" map="00000021"/>
+      <part name="cd-3m.5a" crc="6c40f603" map="00002100"/>
+      <part name="cd-2m.4a" crc="09c8fc2d" map="00210000"/>
+      <part name="cd-4m.6a" crc="637ff38f" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="cd-5m.7a" crc="470befee" map="00000021"/>
+      <part name="cd-7m.9a" crc="22bfb7a3" map="00002100"/>
+      <part name="cd-6m.8a" crc="e7599ac4" map="00210000"/>
+      <part name="cd-8m.10a" crc="211b4b15" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- z80: 0xC00000, 0x20000 bytes -->
+    <part name="cd_q.5k" crc="605fdb0b" offset="0x0" length="0x8000"/>
+    <part name="cd_q.5k" crc="605fdb0b" offset="0x8000" length="0x18000"/>
+    <!-- dsp: 0xC20000, 0x20000 bytes -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" offset="0x0" length="0x2000"/>
+    <part repeat="0x1e000">FF</part>
+    <!-- qsound: 0xC40000, 0x200000 bytes -->
+    <part name="cd-q1.1k" crc="60927775"/>
+    <part name="cd-q2.2k" crc="770f4c47"/>
+    <part name="cd-q3.3k" crc="2f273ffc"/>
+    <part name="cd-q4.4k" crc="2c67821d"/>
+  </rom>
+</misterromdescription>

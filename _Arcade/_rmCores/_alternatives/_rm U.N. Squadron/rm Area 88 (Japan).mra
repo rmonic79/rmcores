@@ -1,0 +1,84 @@
+<misterromdescription>
+  <name>Area 88 (Japan)</name>
+  <setname>area88</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1989</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Shot,Special Weapon,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="2 Coins/1 Credit (1 to continue),4C/1C,3C/1C,2C/1C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="2 Coins/1 Credit (1 to continue),4C/1C,3C/1C,2C/1C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="11,12" ids="Biggest,Big,Small,Normal" name="Damage"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 01 04 FF FF FF FF 26 28 2A 2C 2E 30 08 10 20 00 00 FF FF FF 04 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 2F 00 00 02 00 00 00 00 30 00 00 FF 3F 00 00</part>
+    <part>04 01 00 00 00 40 00 00 FF 5F 00 00 08 01 00 00 00 60 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="unsquad.zip|area88.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="ar_36.12f" crc="65030392" map="01"/>
+      <part name="ar_42.12h" crc="c48170de" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ar_37.13f" crc="33e9694b" map="01"/>
+      <part name="ar_43.13h" crc="7cc8fb9e" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ar_34.10f" crc="f6e80386" map="01"/>
+      <part name="ar_40.10h" crc="be36c145" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="ar_35.11f" crc="86d98ff3" map="01"/>
+      <part name="ar_41.11h" crc="758893d3" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="ar_09.4b" crc="db9376f8" map="00000001"/>
+      <part name="ar_01.4a" crc="392151b4" map="00000010"/>
+      <part name="ar_13.9b" crc="81436481" map="00000100"/>
+      <part name="ar_05.9a" crc="e246ed9f" map="00001000"/>
+      <part name="ar_24.5e" crc="9cd6e2a3" map="00010000"/>
+      <part name="ar_17.5c" crc="0b8e0df4" map="00100000"/>
+      <part name="ar_38.8h" crc="8b9e75b9" map="01000000"/>
+      <part name="ar_32.8f" crc="db6acdcf" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="ar_10.5b" crc="4219b622" map="00000001"/>
+      <part name="ar_02.5a" crc="bac5dec5" map="00000010"/>
+      <part name="ar_14.10b" crc="e6bae179" map="00000100"/>
+      <part name="ar_06.10a" crc="c8f04223" map="00001000"/>
+      <part name="ar_25.7e" crc="15ccf981" map="00010000"/>
+      <part name="ar_18.7c" crc="9336db6a" map="00100000"/>
+      <part name="ar_39.9h" crc="9b8e1363" map="01000000"/>
+      <part name="ar_33.9f" crc="3968f4b5" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="ar_23.13c" crc="f3dd1367" offset="0x0" length="0x8000"/>
+    <part name="ar_23.13c" crc="f3dd1367" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="ar_30.12e" crc="584b43a9"/>
+    <part repeat="0x20000">FF</part>
+  </rom>
+</misterromdescription>

@@ -1,0 +1,85 @@
+<misterromdescription>
+  <name>Carrier Air Wing (USA 901130)</name>
+  <setname>cawingu</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Shot,Special Weapon,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="8 (Hardest),7,6,5,4 (Normal),3,2,1 (Easiest)" name="Difficulty Level (Enemy's Strength)"/>
+    <dip bits="11,12" ids="Hardest,Hard,Easy,Normal" name="Difficulty Level (Player's Strength)"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>20 05 00 FF FF FF FF 28 2A 2C 2E 30 32 02 08 20 14 14 FF FF FF 07 0A 00 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 2F 00 00 04 00 00 00 00 00 00 00 FF 2F 00 00</part>
+    <part>08 00 00 00 00 30 00 00 FF 3F 00 00 08 01 00 00 00 40 00 00 FF 4F 00 00 02 01 00 00 00 50 00 00</part>
+    <part>FF 57 00 00 01 01 00 00 00 58 00 00 FF 7F 00 00 04 01 00 00 00 58 00 00 FF 7F 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="cawing.zip|cawingu.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="cau_36.12f" crc="c2574c0c" map="01"/>
+      <part name="cau_42.12h" crc="d89e00be" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="cau_37.13f" crc="8e6d4f8a" map="01"/>
+      <part name="cau_43.13h" crc="ece07955" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="cau_34.10f" crc="5fda906e" map="01"/>
+      <part name="cau_40.10h" crc="736c1835" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="cau_35.11f" crc="74c2ddf0" map="01"/>
+      <part name="cau_41.11h" crc="2a44bfe5" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="cau_09.4b" crc="d4b17c3a" map="00000001"/>
+      <part name="cau_01.4a" crc="34c3094e" map="00000010"/>
+      <part name="cau_13.9b" crc="9d5c7911" map="00000100"/>
+      <part name="cau_05.9a" crc="f042cc7b" map="00001000"/>
+      <part name="cau_24.5e" crc="0eac450f" map="00010000"/>
+      <part name="cau_17.5c" crc="4fab0d0c" map="00100000"/>
+      <part name="cau_38.8h" crc="cb96ed24" map="01000000"/>
+      <part name="cau_32.8f" crc="433a0859" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="cau_10.5b" crc="4af10ef2" map="00000001"/>
+      <part name="cau_02.5a" crc="3e1f5b34" map="00000010"/>
+      <part name="cau_14.10b" crc="2bef78c4" map="00000100"/>
+      <part name="cau_06.10a" crc="3777ede1" map="00001000"/>
+      <part name="cau_25.7e" crc="859ee531" map="00010000"/>
+      <part name="cau_18.7c" crc="4c52edf1" map="00100000"/>
+      <part name="cau_39.9h" crc="147be975" map="01000000"/>
+      <part name="cau_33.9f" crc="8560c130" map="10000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="cau_23.13b" crc="96fe7485" offset="0x0" length="0x8000"/>
+    <part name="cau_23.13b" crc="96fe7485" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="cau_30.12c" crc="4a613a2c"/>
+    <part name="cau_31.13c" crc="74584493"/>
+  </rom>
+</misterromdescription>

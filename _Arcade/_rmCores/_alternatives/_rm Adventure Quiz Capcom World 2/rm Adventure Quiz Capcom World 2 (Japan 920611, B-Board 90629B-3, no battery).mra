@@ -1,0 +1,58 @@
+<misterromdescription>
+  <name>Adventure Quiz Capcom World 2 (Japan 920611, B-Board 90629B-3, no battery)</name>
+  <setname>cworld2ja</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1992</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="X,Y,R,A,Start" names="Answer 1,Answer 2,Answer 3,Answer 4,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FE,DF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coinage"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="7" ids="On,Off" name="Extended Test Mode"/>
+    <dip bits="8,10" ids="?,?,4,3,2,1,0,?" name="Difficulty"/>
+    <dip bits="11,12" ids="D,?,E,N" name="Extend"/>
+    <dip bits="13,15" ids="1,?,?,?,2,4,5,3" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 04 0C 04 00 40 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 05 00 00 00 00 00 00 00 FF 3F 00 00 05 01 00 00 00 40 00 00 FF 6F 00 00</part>
+    <part>08 01 00 00 00 70 00 00 FF 77 00 00 02 01 00 00 00 78 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="cworld2j.zip|cworld2ja.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="q5_-_34_90629b.8f" crc="de54487f" map="12"/></interleave>
+    <interleave output="16"><part name="q5_-_33_90629b.6f" crc="93248458" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="q5_-_06_90629b.8a" crc="09d0e7ce" map="00000021"/>
+      <part name="q5_-_08_90629b.10a" crc="22e4ce9a" map="00002100"/>
+      <part name="q5_-_05_90629b.7a" crc="f7b3aed6" map="00210000"/>
+      <part name="q5_-_07_90629b.9a" crc="520c6c88" map="21000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="q5_-_09_90629b.12a" crc="e14dc524" offset="0x0" length="0x8000"/>
+    <part name="q5_-_09_90629b.12a" crc="e14dc524" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="q5_-_18_90629b.11c" crc="d10c1b68"/>
+    <part name="q5_-_19_90629b.12c" crc="7d17e496"/>
+  </rom>
+</misterromdescription>

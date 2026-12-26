@@ -1,0 +1,63 @@
+<misterromdescription>
+  <name>Mega Twins (World 900619)</name>
+  <setname>mtwins</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Attack,Jump,Magic Bomb,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,DC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="11,13" ids="4,3,1,2,?,?,?,?" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>1E 04 04 FF FF FF FF 12 14 16 18 1A 1C 08 20 10 00 00 FF FF FF 04 0A 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 2F 00 00 02 00 00 00 00 30 00 00 FF 3F 00 00</part>
+    <part>04 00 00 00 00 40 00 00 FF 6F 00 00 08 00 00 00 00 70 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="mtwins.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="che_30.11f" crc="9a2a2db1" map="01"/>
+      <part name="che_35.11h" crc="a7f96b02" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="che_31.12f" crc="bbff8a99" map="01"/>
+      <part name="che_36.12h" crc="0fa00c39" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="ck-32m.8h" crc="9b70bd41" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="ck-5m.7a" crc="4ec75f15" map="00000021"/>
+      <part name="ck-7m.9a" crc="d85d00d6" map="00002100"/>
+      <part name="ck-1m.3a" crc="f33ca9d4" map="00210000"/>
+      <part name="ck-3m.5a" crc="0ba2047f" map="21000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="ch_09.12b" crc="4d4255b7" offset="0x0" length="0x8000"/>
+    <part name="ch_09.12b" crc="4d4255b7" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="ch_18.11c" crc="f909e8de"/>
+    <part name="ch_19.12c" crc="fc158cf7"/>
+  </rom>
+</misterromdescription>

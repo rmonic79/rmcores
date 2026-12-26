@@ -1,0 +1,65 @@
+<misterromdescription>
+  <name>Nemo (World 901109)</name>
+  <setname>nemor1</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1990</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="11,12" ids="Minimum,Maximum,?,Medium" name="Life Bar"/>
+    <dip bits="16,17" ids="4,3,1,2" name="Lives"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>0E 05 04 FF FF FF FF 02 04 06 08 0A 0C 04 02 20 00 00 FF FF FF 06 0A 00 00 80 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 3F 00 00 04 00 00 00 00 00 00 00 FF 3F 00 00</part>
+    <part>02 00 00 00 00 40 00 00 FF 47 00 00 01 00 00 00 00 48 00 00 FF 67 00 00 04 00 00 00 00 48 00 00</part>
+    <part>FF 67 00 00 08 00 00 00 00 68 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="nemo.zip|nemor1.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="nme_30.11f" crc="71b333db" map="01"/>
+      <part name="nme_35.11h" crc="d153bc18" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="nme_31.12f" crc="7e83dbd2" map="01"/>
+      <part name="nme_36.12h" crc="6aeeec81" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="nm-32m.8h" crc="d6d1add3" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="nm-5m.7a" crc="487b8747" map="00000021"/>
+      <part name="nm-7m.9a" crc="203dc8c6" map="00002100"/>
+      <part name="nm-1m.3a" crc="9e878024" map="00210000"/>
+      <part name="nm-3m.5a" crc="bb01e6b6" map="21000000"/>
+    </interleave>
+    <part repeat="0x600000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="nme_09.12b" crc="0f4b0581" offset="0x0" length="0x8000"/>
+    <part name="nme_09.12b" crc="0f4b0581" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="nme_18.11c" crc="bab333d4"/>
+    <part name="nme_19.12c" crc="2650a0a8"/>
+  </rom>
+</misterromdescription>

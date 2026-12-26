@@ -1,0 +1,98 @@
+<misterromdescription>
+  <name>Muscle Bomber Duo - Ultimate Team Battle (World 931206)</name>
+  <setname>mbombrd</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1993</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,X,Start" names="Grab,Attack/Pin,Jump,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="00,00,08">
+    <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,2C Start" name="Coinage"/>
+    <dip bits="4" ids="On,Off" name="Continue"/>
+    <dip bits="5" ids="Off,On" name="Flip Screen"/>
+    <dip bits="6" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="7" ids="QSound,Mono" name="Sound"/>
+    <dip bits="8,9" ids="4 Players,2 Players,2x2 Players" name="Cabinet"/>
+    <dip bits="10" ids="Multi,Single" name="Coin Slots"/>
+    <dip bits="11,13" ids="3 Normal,4 Hard,5 Very Hard,6 Extra Hard,7 Hardest,0 Extra Easy,1 Very Easy,2 Easy" name="Difficulty"/>
+    <dip bits="14" ids="On,Off" name="Join In"/>
+    <dip bits="15" ids="Business,Photographing" name="Game Mode"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), 16 bytes (all 0 here), then the QSound board (128 bytes): flags, Kabuki keys, family and address of the block of the settings EEPROM -->
+    <part>1E 02 0C FF FF FF FF 2A 2C 2E 30 32 1C 04 08 10 00 00 FF FF FF 03 0C 02 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 FF 7F 00 00 0F 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>0F 02 00 00 00 00 01 00 FF 7F 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0B 76 10 32 54 07 21 43 65 31 31 19 05 96 12 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="mbombrd.zip|qsound.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="mbde_26.11e" crc="72b7451c" map="01"/>
+      <part name="mbde_30.11f" crc="a036dc16" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="mbde_27.12e" crc="4086f534" map="01"/>
+      <part name="mbde_31.12f" crc="085f47f0" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="mbde_24.9e" crc="c20895a5" map="01"/>
+      <part name="mbde_28.9f" crc="2618d5e1" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="mbde_25.10e" crc="9bdb6b11" map="01"/>
+      <part name="mbde_29.10f" crc="3f52d5e5" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="mbde_21.6f" crc="690c026a" map="12"/></interleave>
+    <interleave output="16"><part name="mbde_20.5f" crc="b8b2139b" map="12"/></interleave>
+    <part repeat="0x200000">00</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="mb-1m.3a" crc="41468e06" map="00000021"/>
+      <part name="mb-3m.5a" crc="f453aa9e" map="00002100"/>
+      <part name="mb-2m.4a" crc="2ffbfea8" map="00210000"/>
+      <part name="mb-4m.6a" crc="1eb9841d" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="mb-5m.7a" crc="506b9dc9" map="00000021"/>
+      <part name="mb-7m.9a" crc="aff8c2fb" map="00002100"/>
+      <part name="mb-6m.8a" crc="b76c70e9" map="00210000"/>
+      <part name="mb-8m.10a" crc="e60c9556" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="mb-10m.3c" crc="97976ff5" map="00000021"/>
+      <part name="mb-12m.5c" crc="b350a840" map="00002100"/>
+      <part name="mb-11m.4c" crc="8fb94743" map="00210000"/>
+      <part name="mb-13m.6c" crc="da810d5f" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <!-- z80: 0xC00000, 0x20000 bytes -->
+    <part name="mb_q.5k" crc="d6fa76d1" offset="0x0" length="0x8000"/>
+    <part name="mb_q.5k" crc="d6fa76d1" offset="0x8000" length="0x18000"/>
+    <!-- dsp: 0xC20000, 0x20000 bytes -->
+    <part name="dl-1425.bin" crc="d6cf5ef5" offset="0x0" length="0x2000"/>
+    <part repeat="0x1e000">FF</part>
+    <!-- qsound: 0xC40000, 0x400000 bytes -->
+    <part name="mb-q1.1k" crc="0630c3ce"/>
+    <part name="mb-q2.2k" crc="354f9c21"/>
+    <part name="mb-q3.3k" crc="7838487c"/>
+    <part name="mb-q4.4k" crc="ab66e087"/>
+    <part name="mb-q5.1m" crc="c789fef2"/>
+    <part name="mb-q6.2m" crc="ecb81b61"/>
+    <part name="mb-q7.3m" crc="041e49ba"/>
+    <part name="mb-q8.4m" crc="59fe702a"/>
+  </rom>
+</misterromdescription>

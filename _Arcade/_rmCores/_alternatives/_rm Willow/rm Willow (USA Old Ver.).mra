@@ -1,0 +1,75 @@
+<misterromdescription>
+  <name>Willow (USA Old Ver.)</name>
+  <setname>willowuo</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1989</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+
+  <switches default="FF,FF,FF">
+    <dip bits="6" ids="Upright 2 Players,Upright 1 Player" name="Cabinet"/>
+    <dip bits="7" ids="On,Off" name="Maximum magic/sword power"/>
+    <dip bits="9,12" ids="17 Frames,16 Frames,15 Frames,14 Frames,13 Frames,12 Frames,11 Frames,10 Frames,9 Frames,8 Frames,7 Frames,6 Frames,5 Frames,4 Frames,3 Frames,2 Frames" name="Slow Motion Delay"/>
+    <dip bits="13,15" ids="?,?,Level 6,Level 5,Level 4,Level 3,Level 2,Level 1" name="Starting Level"/>
+    <dip bits="16" ids="On,Off" name="Turbo Mode"/>
+    <dip bits="17" ids="On,Off" name="Freeze"/>
+    <dip bits="18" ids="On,Off" name="Slow Motion"/>
+    <dip bits="19" ids="On,Off" name="Invulnerability"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="Yes,No" name="Display Debug Infos"/>
+    <dip bits="22" ids="No,Yes" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>24 03 00 FF FF FF FF 30 2E 2C 2A 28 26 20 10 08 00 00 FF FF FF 04 0A 00 00 80 00 00 00 40 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 4F 00 00 08 00 00 00 00 50 00 00 FF 6F 00 00</part>
+    <part>02 00 00 00 00 70 00 00 FF 7F 00 00 04 01 00 00 00 00 00 00 FF 3F 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="willow.zip|willowuo.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="wlu_30.11f" crc="d604dbb1" map="01"/>
+      <part name="wlu_35.11h" crc="daee72fe" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="wlu_31.12f" crc="0eb48a83" map="01"/>
+      <part name="wlu_36.12h" crc="36100209" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="wlm-32.8h" crc="dfd9f643" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="wlm-7.7a" crc="afa74b73" map="00000021"/>
+      <part name="wlm-5.9a" crc="12a0dc0b" map="00002100"/>
+      <part name="wlm-3.3a" crc="c6f2abce" map="00210000"/>
+      <part name="wlm-1.5a" crc="4aa4c6d3" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="wl_24.7d" crc="6f0adee5" map="00000001"/>
+      <part name="wl_14.7c" crc="9cf3027d" map="00000010"/>
+      <part name="wl_26.9d" crc="f09c8ecf" map="00000100"/>
+      <part name="wl_16.9c" crc="e35407aa" map="00001000"/>
+      <part name="wl_20.3d" crc="84992350" map="00010000"/>
+      <part name="wl_10.3c" crc="b87b5a36" map="00100000"/>
+      <part name="wl_22.5d" crc="fd3f89f0" map="01000000"/>
+      <part name="wl_12.5c" crc="7da49d69" map="10000000"/>
+    </interleave>
+    <part repeat="0x500000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="wl_09.12b" crc="f6b3d060" offset="0x0" length="0x8000"/>
+    <part name="wl_09.12b" crc="f6b3d060" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="wl_18.11c" crc="bde23d4d"/>
+    <part name="wl_19.12c" crc="683898f5"/>
+  </rom>
+</misterromdescription>
