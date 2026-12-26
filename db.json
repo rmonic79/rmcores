@@ -1,5 +1,5 @@
 {
- "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/3356a4c3e8ea28f3c98fb185cc027097a1d142e0/",
+ "base_files_url": "https://raw.githubusercontent.com/rmonic79/rmcores/9bad44c95469ff7179978c428361da8bac8ae46a/",
  "db_id": "rmonic79/rmcores",
  "files": {
   "MiSTer_FmTowns": {
@@ -8,8 +8,8 @@
    "tags": [
     1,
     7,
-    35,
-    36
+    37,
+    38
    ]
   },
   "Scripts/fmtowns_boot_rom.sh": {
@@ -18,8 +18,8 @@
    "tags": [
     1,
     7,
-    35,
-    36
+    37,
+    38
    ]
   },
   "_Arcade/_rmCores/_alternatives/_Darius/rm Darius (Japan).mra": {
@@ -30,8 +30,8 @@
     1,
     2,
     5,
-    12,
-    13
+    14,
+    15
    ]
   },
   "_Arcade/_rmCores/_alternatives/_Darius/rm Darius (Japan, rev 1).mra": {
@@ -42,13 +42,73 @@
     1,
     2,
     5,
-    12,
-    13
+    14,
+    15
    ]
   },
   "_Arcade/_rmCores/_alternatives/_Darius/rm Darius (US).mra": {
    "hash": "ecc669ac92674d0cc6dfdb1d2d9a418a",
    "size": 4053,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    14,
+    15
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm 1941 - Counter Attack/rm 1941 - Counter Attack (Japan).mra": {
+   "hash": "c9d3d808b1592c98a7d2d64aea8baf13",
+   "size": 4731,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm 1941 - Counter Attack/rm 1941 - Counter Attack (USA 900227).mra": {
+   "hash": "5b1925f05dec91616e89a5dad715d24c",
+   "size": 3746,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm 1941 - Counter Attack/rm 1941 - Counter Attack (World).mra": {
+   "hash": "a24fe27a122d11630aa8897f5b483196",
+   "size": 3742,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Adventure Quiz Capcom World 2/rm Adventure Quiz Capcom World 2 (Japan 920611, B-Board 90629B-3, no battery).mra": {
+   "hash": "19f1753735c38e043d358a30832a7fd2",
+   "size": 3419,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Adventure Quiz Capcom World 2/rm Adventure Quiz Capcom World 2 (Japan 920611, B-Board 91634B-2).mra": {
+   "hash": "ac3b9bf1025d3f017cd6c82d788ceb13",
+   "size": 3406,
    "tags": [
     0,
     1,
@@ -66,8 +126,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Aero Fighters/rm Aero Fighters (Taiwan - Japan, set 2).mra": {
@@ -78,8 +138,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Aero Fighters/rm Sonic Wings (Japan).mra": {
@@ -90,8 +150,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Air Buster - Trouble Specialty Raid Unit/rm Air Buster - Trouble Specialty Raid Unit (Japan).mra": {
@@ -102,8 +162,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Air Buster - Trouble Specialty Raid Unit/rm Air Buster - Trouble Specialty Raid Unit (bootleg).mra": {
@@ -114,8 +174,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Asuka & Asuka/rm Asuka & Asuka (Japan).mra": {
@@ -126,8 +186,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Asuka & Asuka/rm Asuka & Asuka (Japan, rev 1).mra": {
@@ -138,8 +198,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Japan rev A).mra": {
@@ -150,8 +210,8 @@
     1,
     2,
     5,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Japan).mra": {
@@ -162,8 +222,8 @@
     1,
     2,
     5,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (Korea).mra": {
@@ -174,8 +234,8 @@
     1,
     2,
     5,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Blood Bros/rm Blood Bros (US).mra": {
@@ -186,8 +246,8 @@
     1,
     2,
     5,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (US, rev 1).mra": {
@@ -198,8 +258,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World).mra": {
@@ -210,8 +270,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World, prototype, newer).mra": {
@@ -222,8 +282,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Bonze Adventure (World, prototype, older).mra": {
@@ -234,8 +294,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Jigoku Meguri (Japan).mra": {
@@ -246,8 +306,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Bonze Adventure/rm Jigoku Meguri (Japan, rev 1).mra": {
@@ -258,8 +318,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Boogie Wings/rm Boogie Wings (Asia v1.5, 92.12.07).mra": {
@@ -414,8 +474,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Germany, oldest).mra": {
@@ -426,8 +486,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Germany, version 1).mra": {
@@ -438,8 +498,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Italy).mra": {
@@ -450,8 +510,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, oldest).mra": {
@@ -462,8 +522,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, version 1).mra": {
@@ -474,8 +534,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Japan, version 2).mra": {
@@ -486,8 +546,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Prototype).mra": {
@@ -498,8 +558,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Spain, oldest).mra": {
@@ -510,8 +570,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (Spain, version 1).mra": {
@@ -522,8 +582,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (US, version 1).mra": {
@@ -534,8 +594,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (US, version 2).mra": {
@@ -546,8 +606,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (World) LINK MASTER.mra": {
@@ -558,8 +618,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cadash/rm Cadash (World) LINK SLAVE.mra": {
@@ -570,8 +630,140 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Cadillacs and Dinosaurs/rm Cadillacs - Kyouryuu Shin Seiki (Japan 930201).mra": {
+   "hash": "3a9f59f42302ced1d033431a3c37651f",
+   "size": 4534,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Cadillacs and Dinosaurs/rm Cadillacs and Dinosaurs (Asia TW 930223).mra": {
+   "hash": "f21c12d653674d0853e68aec114b63cd",
+   "size": 4525,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Cadillacs and Dinosaurs/rm Cadillacs and Dinosaurs (USA 930201).mra": {
+   "hash": "e4eaab3f98ebc7a7e41f2b56981c146e",
+   "size": 4524,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Captain Commando/rm Captain Commando (Japan 910928).mra": {
+   "hash": "87e76b8a30c203319076068573507121",
+   "size": 3794,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Captain Commando/rm Captain Commando (Japan 911202).mra": {
+   "hash": "a4371a02c1be23622747ebd4921112be",
+   "size": 3790,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Captain Commando/rm Captain Commando (USA 910928).mra": {
+   "hash": "191b3b6bf8da94eb6686d172cd8117fc",
+   "size": 3788,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Captain Commando/rm Captain Commando (World 911014).mra": {
+   "hash": "dc0396e149a2acbba9f1989fea6b2afb",
+   "size": 3785,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Carrier Air Wing/rm Carrier Air Wing (USA 901012).mra": {
+   "hash": "6b8a03b09a706a207f1219201670e448",
+   "size": 3575,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Carrier Air Wing/rm Carrier Air Wing (USA 901130).mra": {
+   "hash": "e16a67507cbf9742420e971bb30ca539",
+   "size": 4580,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Carrier Air Wing/rm Carrier Air Wing (World 901009).mra": {
+   "hash": "981172df23f50f36b3ba97128beb9e17",
+   "size": 3571,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Carrier Air Wing/rm U.S. Navy (Japan 901012).mra": {
+   "hash": "ab5699a3f40d7c98b653c326d3a8b85b",
+   "size": 4579,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cosmo Police Galivan/rm Cosmo Police Galivan (12-11-1985).mra": {
@@ -582,8 +774,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Cosmo Police Galivan/rm Cosmo Police Galivan (12-16-1985).mra": {
@@ -594,8 +786,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm DJ Boy/rm DJ Boy (Japan, set 1).mra": {
@@ -606,8 +798,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm DJ Boy/rm DJ Boy (Japan, set 2).mra": {
@@ -618,8 +810,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm DJ Boy/rm DJ Boy (US, set 1).mra": {
@@ -630,8 +822,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm DJ Boy/rm DJ Boy (US, set 2).mra": {
@@ -642,8 +834,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Disco No.1/rm Disco No.1 (Rev.F).mra": {
@@ -658,6 +850,210 @@
     11
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Dynasty Wars/rm Dynasty Wars (USA, B-Board 88622B-3).mra": {
+   "hash": "d5f841ff78c345a58fa6729824de13aa",
+   "size": 5435,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Dynasty Wars/rm Tenchi wo Kurau (Japan Resale Ver.).mra": {
+   "hash": "42720559f24dfd361751aa412036cffa",
+   "size": 3567,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Dynasty Wars/rm Tenchi wo Kurau (Japan).mra": {
+   "hash": "e4187fde6995349ed1476b1f71fb17e1",
+   "size": 5398,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (Japan 900112).mra": {
+   "hash": "2aa6785871d32d0cf03ffc3d625a9085",
+   "size": 4689,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (Japan 900305).mra": {
+   "hash": "e430c01f6a72802cb946e723cfe9a00c",
+   "size": 4671,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (Japan 900405).mra": {
+   "hash": "159eae464d99a0651bedb0a99ce5d1e3",
+   "size": 4673,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (Japan 900613).mra": {
+   "hash": "7ced5514e3109e1e234e2d42f9c59334",
+   "size": 4669,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (Japan).mra": {
+   "hash": "0c63172ccbbd869f59fa38a0016e94e3",
+   "size": 4672,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (USA 900112).mra": {
+   "hash": "a0feb4565696cec2be69651caf9f8681",
+   "size": 3672,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (USA 900424).mra": {
+   "hash": "d79511b5e9303048cde98c7bf06f1e59",
+   "size": 3680,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (USA 900613).mra": {
+   "hash": "34185ace825199d5f4196f2ba4a39a5e",
+   "size": 3672,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (USA, set 1).mra": {
+   "hash": "eda7c2e905b664a89947354898771a5a",
+   "size": 3667,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (USA, set 2).mra": {
+   "hash": "24e577514baa180b38c96e41d73cc465",
+   "size": 3891,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight/rm Final Fight (World, set 2).mra": {
+   "hash": "2acee24b194f519c73e158a75601a166",
+   "size": 3674,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Ghouls'n Ghosts/rm Daimakaimura (Japan Resale Ver.).mra": {
+   "hash": "c7348aad74c34fedef11368c8316ea8b",
+   "size": 3861,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Ghouls'n Ghosts/rm Daimakaimura (Japan).mra": {
+   "hash": "bce92b84aae41ec06cfe55130faf363f",
+   "size": 5579,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Ghouls'n Ghosts/rm Ghouls'n Ghosts (USA).mra": {
+   "hash": "d5c3b3c8cdbd5995e590a0fad9193585",
+   "size": 4657,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Heavy Unit/rm Heavy Unit (Japan, alternate ROM format).mra": {
    "hash": "b86c7f155a3fe054b7e531d6ec01aa90",
    "size": 3367,
@@ -666,8 +1062,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Heavy Unit/rm Heavy Unit (Japan, newer).mra": {
@@ -678,8 +1074,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Heavy Unit/rm Heavy Unit (Japan, older).mra": {
@@ -690,8 +1086,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Heavy Unit/rm Heavy Unit -U.S.A. Version- (US).mra": {
@@ -702,8 +1098,8 @@
     1,
     2,
     5,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Karate Blazers/rm Karate Blazers (US).mra": {
@@ -714,8 +1110,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Karate Blazers/rm Karate Blazers (World, Tecmo license).mra": {
@@ -726,8 +1122,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Karate Blazers/rm Karate Blazers (World, set 2).mra": {
@@ -738,8 +1134,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Karate Blazers/rm Toushin Blazers (Japan, Tecmo license).mra": {
@@ -750,8 +1146,152 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Knights of the Round/rm Knights of the Round (Japan 911127, B-Board 89625B-1).mra": {
+   "hash": "e4cd04b42f1fa161f0d145b13123c13d",
+   "size": 5707,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Knights of the Round/rm Knights of the Round (Japan 911127, B-Board 91634B-2).mra": {
+   "hash": "57d8c2db48da9d6abba74bec9161ac9b",
+   "size": 3709,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Knights of the Round/rm Knights of the Round (USA 911127).mra": {
+   "hash": "5fc0b472b5f29914509cfecf8ff15bf2",
+   "size": 3689,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Magic Sword - Heroic Fantasy/rm Magic Sword - Heroic Fantasy (Japan 900623).mra": {
+   "hash": "cbdcbfa246d8582b28bec183f1e972bf",
+   "size": 4726,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Magic Sword - Heroic Fantasy/rm Magic Sword - Heroic Fantasy (USA 900725).mra": {
+   "hash": "4f792ec00376f9f88312d340987ee1d6",
+   "size": 3731,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Magic Sword - Heroic Fantasy/rm Magic Sword - Heroic Fantasy (World 900623).mra": {
+   "hash": "90b4dba4059216364caddbc6ff574260",
+   "size": 3731,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mega Man - The Power Battle/rm Mega Man - The Power Battle (CPS1, Asia 951006).mra": {
+   "hash": "51166e04c38b193414c7469f1d0a2cb0",
+   "size": 3989,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mega Man - The Power Battle/rm Rockman - The Power Battle (CPS1, Japan 950922).mra": {
+   "hash": "0e7ae313e58e7ea4edb2a637d18814a4",
+   "size": 3939,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mega Twins/rm Chiki Chiki Boys (Japan 900619).mra": {
+   "hash": "d3bff067c2edba5f46ffdf14922c997e",
+   "size": 4426,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mercs/rm Mercs (USA 900302).mra": {
+   "hash": "1fb3e4417bae94de272a31464dbad6e6",
+   "size": 3959,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mercs/rm Mercs (USA 900608).mra": {
+   "hash": "08a49e10eca26ec2bf4bcf639b488614",
+   "size": 3959,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mercs/rm Senjou no Ookami II (Japan 900302).mra": {
+   "hash": "30839423310c23275f34cbe883387c22",
+   "size": 4982,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Minky Monkey/rm Minky Monkey (Japan).mra": {
@@ -766,6 +1306,54 @@
     11
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Muscle Bomber Duo - Ultimate Team Battle/rm Muscle Bomber Duo - Heat Up Warriors (Japan 931206).mra": {
+   "hash": "101b101a9bc50571f6e1ad6689087b5d",
+   "size": 5481,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Nemo/rm Nemo (Japan 901120, 88622B-3 ROM board).mra": {
+   "hash": "f7ace78fda3b94d8620affe24b84ab2c",
+   "size": 4578,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Nemo/rm Nemo (Japan 901120, 89625B-1 ROM board).mra": {
+   "hash": "4240e42c2e372ba00f6def59c063c3de",
+   "size": 4556,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Nemo/rm Nemo (World 901109).mra": {
+   "hash": "d141b5d9244a6eb479a76cea694bfbfd",
+   "size": 3543,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Night Slashers/rm Night Slashers (Japan Rev 1.2, DE-0397-0 PCB).mra": {
    "hash": "2183f3f96f4bf9594c6f229545147221",
    "size": 4906,
@@ -774,8 +1362,8 @@
     1,
     2,
     5,
-    18,
-    19
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Night Slashers/rm Night Slashers (Over Sea Rev 1.2, DE-0397-0 PCB).mra": {
@@ -786,8 +1374,8 @@
     1,
     2,
     5,
-    18,
-    19
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Night Slashers/rm Night Slashers (US Rev 1.2, DE-0395-1 PCB).mra": {
@@ -798,8 +1386,8 @@
     1,
     2,
     5,
-    18,
-    19
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ninja Emaki/rm Ninja Emaki (Tecfri license).mra": {
@@ -810,8 +1398,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ninja Emaki/rm Youma Ninpou Chou (Game Electronics bootleg, set 1).mra": {
@@ -822,8 +1410,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ninja Emaki/rm Youma Ninpou Chou (Game Electronics bootleg, set 2).mra": {
@@ -834,8 +1422,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ninja Emaki/rm Youma Ninpou Chou (Japan).mra": {
@@ -846,8 +1434,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ninja Emaki/rm Youma Ninpou Chou (Japan, alt).mra": {
@@ -858,8 +1446,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Power Spikes/rm Power Spikes (Korea).mra": {
@@ -870,8 +1458,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Power Spikes/rm Power Spikes (US).mra": {
@@ -882,8 +1470,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Power Spikes/rm Super Volley '91 (Japan).mra": {
@@ -894,8 +1482,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Pro Tennis/rm Tennis (bootleg of Pro Tennis).mra": {
@@ -910,6 +1498,18 @@
     11
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Quiz & Dragons - Capcom Quiz Game/rm Quiz & Dragons - Capcom Quiz Game (Japan Resale Ver. 940921).mra": {
+   "hash": "2f95444a8a5f54ea8e5b54a65b9ce740",
+   "size": 3206,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Raiden/rm Raiden (Japan).mra": {
    "hash": "f1a93f332fcf7dc30bcffe592ed808b0",
    "size": 6132,
@@ -918,8 +1518,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Raiden/rm Raiden (Korea).mra": {
@@ -930,8 +1530,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Raiden/rm Raiden (Taiwan).mra": {
@@ -942,8 +1542,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Raiden/rm Raiden (US).mra": {
@@ -954,8 +1554,8 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Raiden/rm Raiden (World set 2, newer hardware).mra": {
@@ -966,8 +1566,32 @@
     1,
     2,
     5,
-    22,
-    23
+    24,
+    25
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Saturday Night Slam Masters/rm Muscle Bomber - The Body Explosion (Japan 930713).mra": {
+   "hash": "dd4e25cade3e20219cc52e4dedda5e09",
+   "size": 5025,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Saturday Night Slam Masters/rm Saturday Night Slam Masters (USA 930713).mra": {
+   "hash": "a7b1a23fa7058d7bd341234dd88312d3",
+   "size": 5251,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Scrambled Egg/rm Eggs (USA).mra": {
@@ -990,8 +1614,8 @@
     1,
     2,
     5,
-    26,
-    27
+    28,
+    29
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Olympic Soccer '92 (set 2).mra": {
@@ -1002,8 +1626,8 @@
     1,
     2,
     5,
-    26,
-    27
+    28,
+    29
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Olympic Soccer '92 (set 3).mra": {
@@ -1014,8 +1638,8 @@
     1,
     2,
     5,
-    26,
-    27
+    28,
+    29
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Seibu Cup Soccer (set 2).mra": {
@@ -1026,8 +1650,8 @@
     1,
     2,
     5,
-    26,
-    27
+    28,
+    29
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Seibu Cup Soccer/rm Seibu Cup Soccer (set 3).mra": {
@@ -1038,8 +1662,572 @@
     1,
     2,
     5,
-    26,
-    27
+    28,
+    29
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 910214).mra": {
+   "hash": "d29f898c388b188b86cd715eba72e7d9",
+   "size": 4388,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 910306).mra": {
+   "hash": "50b34ff619d2eb65c65e88a4b4dd5956",
+   "size": 4386,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 910411).mra": {
+   "hash": "a3b4b671e56f62ba0d99aaeb310f1cba",
+   "size": 4384,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 910522).mra": {
+   "hash": "daa39d2866925bf9b710030e51e44903",
+   "size": 4384,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 911210, CPS-B-13).mra": {
+   "hash": "dc0fc2237ce4fd4c0297e89c7c75d91b",
+   "size": 4380,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 911210, CPS-B-17).mra": {
+   "hash": "25d3fdbb64541eaaf5b00c2bb48ff736",
+   "size": 4389,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (Japan 920312).mra": {
+   "hash": "8e701248dd142fcdb2bd41cde6fae9e2",
+   "size": 4388,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910206).mra": {
+   "hash": "a54443ecbf68f3cb895ed67863b88a6b",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910214).mra": {
+   "hash": "048b3f3c52e5fb54639954fee205e53f",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910306).mra": {
+   "hash": "aca571c0cc414162dc64d61b05816a4b",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910318).mra": {
+   "hash": "1f6b4d60bb42c138ce160d3f071231cb",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910411).mra": {
+   "hash": "67f067c1e0658e44b3c2e7f6fbc1c90e",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910522, Rev. G).mra": {
+   "hash": "75a4878e6cc47f7b5c98da18aa29db0a",
+   "size": 4290,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910522, Rev. H).mra": {
+   "hash": "2193852c71beb17a54aee92cd32ddbcb",
+   "size": 4290,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 910522, Rev. I).mra": {
+   "hash": "64460b96c3feac3be62b70d4ee858c20",
+   "size": 4290,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 911101).mra": {
+   "hash": "a47daf8b7f84b9a9dbaee6f99a49df83",
+   "size": 4286,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (USA 920312).mra": {
+   "hash": "8a32f17cc75b7943bea2566d4a07e397",
+   "size": 4294,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910129).mra": {
+   "hash": "b7a74ec5e96f158d4fa0fb970309d025",
+   "size": 4274,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910204).mra": {
+   "hash": "e765a4874a2a2b5640e998f125d5f4aa",
+   "size": 4280,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910204, conversion).mra": {
+   "hash": "96867d4fa14b2707473e99b4f8989525",
+   "size": 5091,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910214).mra": {
+   "hash": "d9b9192158dba20b4378c5a737c6658d",
+   "size": 4282,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910318).mra": {
+   "hash": "38e652a36f0e7c63876621d86d06af8c",
+   "size": 4284,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior/rm Street Fighter II - The World Warrior (World 910411).mra": {
+   "hash": "41c285e5c6e3ea058c5b72a07eb7a7ef",
+   "size": 4284,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (Japan 920322).mra": {
+   "hash": "1f107f2ddb0e13d11e1a67a513b5122e",
+   "size": 4013,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (Japan 920513).mra": {
+   "hash": "6b55f70a9d625b38352b69056f357eb2",
+   "size": 4013,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (Japan 920803).mra": {
+   "hash": "123964e27c79419e6b956f0006d5e34e",
+   "size": 4014,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (Taiwan 920313).mra": {
+   "hash": "4ee50f68f63366143f0303fe4d8b29e5",
+   "size": 3919,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (USA 920313).mra": {
+   "hash": "5f5b5074c8adfd4e0d19963a4b7784d9",
+   "size": 3918,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (USA 920513).mra": {
+   "hash": "ce156c1b5bec76ae3f33d42b5e19825f",
+   "size": 3918,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (USA 920803).mra": {
+   "hash": "d4c848b2026be386285b22fc554d7d25",
+   "size": 3918,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition/rm Street Fighter II' - Champion Edition (World 920313).mra": {
+   "hash": "114a9adc6360154ebef2bc3300a363ac",
+   "size": 3920,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Hyper Fighting/rm Street Fighter II' - Hyper Fighting (USA 921209).mra": {
+   "hash": "08e1707a75975c797f8985a542899320",
+   "size": 3913,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Hyper Fighting/rm Street Fighter II' Turbo - Hyper Fighting (Japan 921209).mra": {
+   "hash": "c2c0f03af5693ec0ed0f1b304fc1f716",
+   "size": 4013,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Strider/rm Strider (USA, B-Board 89624B-3).mra": {
+   "hash": "ffc4b0bb4ea1aed616c4396e12906a90",
+   "size": 4047,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Strider/rm Strider Hiryu (Japan Resale Ver.).mra": {
+   "hash": "4461d69c82245230a9b15421adf395b7",
+   "size": 3797,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Strider/rm Strider Hiryu (Japan).mra": {
+   "hash": "12c2b4615291dd5eef3697e0bf421acf",
+   "size": 5804,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons/rm The King of Dragons (Japan 910805, B-Board 89625B-1).mra": {
+   "hash": "6e2c61390ecb065ff5b16e03cded802f",
+   "size": 5691,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons/rm The King of Dragons (Japan 910805, B-Board 90629B-3).mra": {
+   "hash": "143f3496745985ace63ee3e54215f5ed",
+   "size": 3930,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons/rm The King of Dragons (USA 910910).mra": {
+   "hash": "e7677d5fe7b9c4125c279ab5d8161ff5",
+   "size": 4136,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons/rm The King of Dragons (World 910711).mra": {
+   "hash": "017872c633fa1e54dc09b75a3ac5af5a",
+   "size": 4133,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons/rm The King of Dragons (World 910731).mra": {
+   "hash": "6cc6bc8a5695b58aa636e753b76f472f",
+   "size": 4129,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The Punisher/rm The Punisher (Hispanic 930422).mra": {
+   "hash": "3f3c49e05c66da132c0c360087951bff",
+   "size": 4839,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The Punisher/rm The Punisher (Japan 930422).mra": {
+   "hash": "a49b2f91589b0845c3df7c0f5d86fde3",
+   "size": 4383,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The Punisher/rm The Punisher (USA 930422).mra": {
+   "hash": "4bde1d7b757182fdedd44e3c433042a8",
+   "size": 4834,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Three Wonders/rm Three Wonders (USA 910520).mra": {
+   "hash": "e03130c678844e3b8838dce7e9704327",
+   "size": 4249,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Three Wonders/rm Three Wonders (World 910513).mra": {
+   "hash": "ed0c5c02fc04a96ad78bd24a763e275e",
+   "size": 4247,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Three Wonders/rm Wonder 3 (Japan 910520).mra": {
+   "hash": "e2cd8292d778c43d07c67398f4db8f79",
+   "size": 5781,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Turbo Force/rm Turbo Force (US, set 1).mra": {
@@ -1050,8 +2238,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Turbo Force/rm Turbo Force (US, set 2).mra": {
@@ -1062,8 +2250,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Turbo Force/rm Turbo Force (World, set 2).mra": {
@@ -1074,8 +2262,8 @@
     1,
     2,
     5,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm U.N. Defense Force - Earth Joker/rm U.N. Defense Force - Earth Joker (Japan, prototype).mra": {
@@ -1086,8 +2274,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm U.N. Defense Force - Earth Joker/rm U.N. Defense Force - Earth Joker (US-Japan, set 2).mra": {
@@ -1098,8 +2286,8 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm U.N. Defense Force - Earth Joker/rm U.N. Defense Force - Earth Joker (US-Japan, set 3).mra": {
@@ -1110,8 +2298,32 @@
     1,
     2,
     5,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm U.N. Squadron/rm Area 88 (Japan Resale Ver.).mra": {
+   "hash": "19965df54af18226cb9dc10000b40e68",
+   "size": 3263,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm U.N. Squadron/rm Area 88 (Japan).mra": {
+   "hash": "ea29ee632545fa08cd9aea79c06f669b",
+   "size": 4457,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar/rm Ufo Robo Dangar (12-1-1986).mra": {
@@ -1122,8 +2334,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar/rm Ufo Robo Dangar (9-26-1986, Japan).mra": {
@@ -1134,8 +2346,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar/rm Ufo Robo Dangar (9-26-1986, bootleg set 1).mra": {
@@ -1146,8 +2358,8 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar/rm Ufo Robo Dangar (9-26-1986, bootleg set 2).mra": {
@@ -1158,8 +2370,162 @@
     1,
     2,
     5,
-    14,
-    15
+    16,
+    17
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Varth - Operation Thunderstorm/rm Varth - Operation Thunderstorm (Japan 920714).mra": {
+   "hash": "a426a059ebcb671e299e043177975f73",
+   "size": 4634,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Varth - Operation Thunderstorm/rm Varth - Operation Thunderstorm (Japan Resale Ver. 920714).mra": {
+   "hash": "4b2ecc8a7594a7e6923335859af876dc",
+   "size": 3417,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Varth - Operation Thunderstorm/rm Varth - Operation Thunderstorm (USA 920612).mra": {
+   "hash": "f8f639b74fa3983f11fd741c535cb198",
+   "size": 3419,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Varth - Operation Thunderstorm/rm Varth - Operation Thunderstorm (World 920612).mra": {
+   "hash": "821ba48738281d11e0cbe62704f97319",
+   "size": 3865,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Warriors of Fate/rm Sangokushi II (Asia 921005).mra": {
+   "hash": "8b4e49b80b099339834a92bace818a87",
+   "size": 4462,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Warriors of Fate/rm Tenchi wo Kurau II - Sekiheki no Tatakai (Japan 921031).mra": {
+   "hash": "37199620ef40842fa064b5577c2a4bfb",
+   "size": 4490,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Warriors of Fate/rm Warriors of Fate (USA 921031).mra": {
+   "hash": "a2affd3a93ee4dd724f68f68f518c47d",
+   "size": 4464,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Warriors of Fate/rm Warriors of Fate (World 921002).mra": {
+   "hash": "73bba31b449e8c10707437f189439265",
+   "size": 4468,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Willow/rm Willow (Japan).mra": {
+   "hash": "03b57b43e78fffe8b277e7fd53c80ffe",
+   "size": 5163,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Willow/rm Willow (USA Old Ver.).mra": {
+   "hash": "dcc16f45402da17279f802f617fe059c",
+   "size": 4179,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Willow/rm Willow (USA).mra": {
+   "hash": "7302ed7323010a07fe17d9099f1d875b",
+   "size": 4164,
+   "tags": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm 1941 - Counter Attack (World 900227).mra": {
+   "hash": "f1f77b1291ad4fe9440ce165095874a5",
+   "size": 3740,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Adventure Quiz Capcom World 2 (Japan 920611).mra": {
+   "hash": "a42adc56704f61f9677f2487f7021ab3",
+   "size": 4502,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Air Buster - Trouble Specialty Raid Unit (World).mra": {
@@ -1169,8 +2535,8 @@
     0,
     1,
     2,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/rm Asuka & Asuka (World).mra": {
@@ -1180,8 +2546,8 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/rm Blood Bros (World).mra": {
@@ -1191,8 +2557,8 @@
     0,
     1,
     2,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/rm Bonze Adventure (World, rev 1).mra": {
@@ -1202,8 +2568,8 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/rm Boogie Wings (Euro v1.5, 92.12.07).mra": {
@@ -1246,8 +2612,41 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/rm Cadillacs and Dinosaurs (World 930201).mra": {
+   "hash": "6a26e17acd0ed453b23391616b26c138",
+   "size": 4515,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Captain Commando (World 911202).mra": {
+   "hash": "9e2cb1cf64fa21bab8ef53fa83c2fd2e",
+   "size": 3768,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Carrier Air Wing (World 901012).mra": {
+   "hash": "9c4a402bf34e147760c42fc829e6de5b",
+   "size": 3554,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Cosmo Police Galivan (12-26-1985).mra": {
@@ -1257,8 +2656,8 @@
     0,
     1,
     2,
-    14,
-    15
+    16,
+    17
    ]
   },
   "_Arcade/_rmCores/rm D-Con.mra": {
@@ -1268,8 +2667,8 @@
     0,
     1,
     2,
-    24,
-    25
+    26,
+    27
    ]
   },
   "_Arcade/_rmCores/rm DJ Boy (World).mra": {
@@ -1279,8 +2678,8 @@
     0,
     1,
     2,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/rm Darius (World).mra": {
@@ -1290,8 +2689,8 @@
     0,
     1,
     2,
-    12,
-    13
+    14,
+    15
    ]
   },
   "_Arcade/_rmCores/rm Darius Extra Version (Japan).mra": {
@@ -1301,8 +2700,8 @@
     0,
     1,
     2,
-    12,
-    13
+    14,
+    15
    ]
   },
   "_Arcade/_rmCores/rm Disco No.1.mra": {
@@ -1327,6 +2726,28 @@
     11
    ]
   },
+  "_Arcade/_rmCores/rm Dynasty Wars (USA, B-Board 89624B-).mra": {
+   "hash": "9765d018f67873f65f504a6c66da097b",
+   "size": 3753,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Final Fight (World, set 1).mra": {
+   "hash": "c2e8cc8a6f2fcc0639455453bf0f9957",
+   "size": 3656,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/rm Galmedes (Japan).mra": {
    "hash": "adbb0dc7c80452d49f233d11a60486db",
    "size": 3828,
@@ -1334,8 +2755,30 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/rm Ghouls'n Ghosts (World).mra": {
+   "hash": "e154a135c9435c82178841d66bdd2541",
+   "size": 4421,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Gulun.Pa! (Japan 931220 L) (prototype).mra": {
+   "hash": "d4e5b9fc3ef14833543b544b3b384b75",
+   "size": 2986,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Heavy Unit (World).mra": {
@@ -1345,8 +2788,8 @@
     0,
     1,
     2,
-    16,
-    17
+    18,
+    19
    ]
   },
   "_Arcade/_rmCores/rm Karate Blazers (World, set 1).mra": {
@@ -1356,8 +2799,19 @@
     0,
     1,
     2,
-    20,
-    21
+    22,
+    23
+   ]
+  },
+  "_Arcade/_rmCores/rm Knights of the Round (World 911127).mra": {
+   "hash": "b9c02b40e13369df26eb288bdbe6a289",
+   "size": 3677,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Kokontouzai Eto Monogatari (Japan).mra": {
@@ -1367,8 +2821,8 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
    ]
   },
   "_Arcade/_rmCores/rm Lock'n'Chase.mra": {
@@ -1382,6 +2836,28 @@
     11
    ]
   },
+  "_Arcade/_rmCores/rm Magic Sword - Heroic Fantasy (World 900725).mra": {
+   "hash": "60a382acead8d372a81b38d227ed1db5",
+   "size": 3720,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Magical Pumpkin - Puroland de Daibouken (Japan 960712).mra": {
+   "hash": "44eec07f1edc3867be00555b306b2ea6",
+   "size": 3635,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/rm Maze of Flott (Japan).mra": {
    "hash": "9ba74067526f45200f617f85041f8e8e",
    "size": 3692,
@@ -1389,8 +2865,41 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/rm Mega Man - The Power Battle (CPS1, USA 951006).mra": {
+   "hash": "c0b69840263c4b9e867a46250195f66d",
+   "size": 3974,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Mega Twins (World 900619).mra": {
+   "hash": "db774c3a49e7be37c1a9904958cd6e4e",
+   "size": 3412,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Mercs (World 900302).mra": {
+   "hash": "d7b1c0b994dd94d2899bf81e812b6c70",
+   "size": 3949,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Minky Monkey.mra": {
@@ -1404,6 +2913,28 @@
     11
    ]
   },
+  "_Arcade/_rmCores/rm Muscle Bomber Duo - Ultimate Team Battle (World 931206).mra": {
+   "hash": "f4fdbb1cf3ee3e1c59f7a51bc6da10b7",
+   "size": 5473,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Nemo (World 901130).mra": {
+   "hash": "7a426cb9e0f3c919c5f7ac4a9ebf4612",
+   "size": 3534,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/rm Night Slashers (Korea Rev 1.3, DE-0397-0 PCB).mra": {
    "hash": "13c88e3dbca92fdb3d6580840e885a9a",
    "size": 4660,
@@ -1411,8 +2942,8 @@
     0,
     1,
     2,
-    18,
-    19
+    20,
+    21
    ]
   },
   "_Arcade/_rmCores/rm Ninja Emaki (US).mra": {
@@ -1422,8 +2953,30 @@
     0,
     1,
     2,
-    14,
-    15
+    16,
+    17
+   ]
+  },
+  "_Arcade/_rmCores/rm Pnickies (Japan 940608).mra": {
+   "hash": "f09800d91f195b3bac193d4ce9ed091d",
+   "size": 3872,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Pokonyan! Balloon (Japan 940322).mra": {
+   "hash": "3efe3c1f3bfd8aa934863c444fb3058d",
+   "size": 4082,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Power Spikes (World).mra": {
@@ -1433,8 +2986,8 @@
     0,
     1,
     2,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/rm Pro Tennis (Japan).mra": {
@@ -1448,6 +3001,28 @@
     11
    ]
   },
+  "_Arcade/_rmCores/rm Quiz & Dragons - Capcom Quiz Game (USA 920701).mra": {
+   "hash": "450f0a324a5875a94ac3f9a02d60a933",
+   "size": 3670,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Quiz Tonosama no Yabou 2 - Zenkoku-ban (Japan 950123).mra": {
+   "hash": "38b2f79d9072e1c069eefd743d47264d",
+   "size": 4047,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
   "_Arcade/_rmCores/rm Raiden (World).mra": {
    "hash": "ad7ba9af7993c73397d0ac8ee61db419",
    "size": 6127,
@@ -1455,8 +3030,8 @@
     0,
     1,
     2,
-    22,
-    23
+    24,
+    25
    ]
   },
   "_Arcade/_rmCores/rm Rock Duck (prototype).mra": {
@@ -1477,8 +3052,19 @@
     0,
     1,
     2,
-    24,
-    25
+    26,
+    27
+   ]
+  },
+  "_Arcade/_rmCores/rm Saturday Night Slam Masters (World 930713).mra": {
+   "hash": "442f413edc93721bc9bb5540423edd24",
+   "size": 5238,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Scrambled Egg.mra": {
@@ -1499,8 +3085,8 @@
     0,
     1,
     2,
-    26,
-    27
+    28,
+    29
    ]
   },
   "_Arcade/_rmCores/rm Sky Smasher.mra": {
@@ -1510,8 +3096,52 @@
     0,
     1,
     2,
-    24,
-    25
+    26,
+    27
+   ]
+  },
+  "_Arcade/_rmCores/rm Street Fighter II - The World Warrior (World 910522).mra": {
+   "hash": "e19f6211bb945136fc73aa21c6b011ce",
+   "size": 4272,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Street Fighter II' - Champion Edition (World 920513).mra": {
+   "hash": "085ddedd8322bdbdc748cc1e0168c214",
+   "size": 3906,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Street Fighter II' - Hyper Fighting (World 921209).mra": {
+   "hash": "ff746a74b56912a1567893dcf16e304a",
+   "size": 3903,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Strider (USA, B-Board 89624B-2).mra": {
+   "hash": "022c74191d50dad2308606b8ec5ccf23",
+   "size": 3958,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Super Doubles Tennis.mra": {
@@ -1532,8 +3162,41 @@
     0,
     1,
     2,
-    30,
-    31
+    32,
+    33
+   ]
+  },
+  "_Arcade/_rmCores/rm The King of Dragons (World 910805).mra": {
+   "hash": "8d1d3d574eb3ea8c0747eb756f4f6ba4",
+   "size": 4122,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm The Punisher (World 930422).mra": {
+   "hash": "30162ad574c0ad60994d976ede4f666d",
+   "size": 4821,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Three Wonders (World 910520).mra": {
+   "hash": "e27c98a3db27005ca31faa07066ad5ea",
+   "size": 4236,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Treasure Island (Data East).mra": {
@@ -1554,8 +3217,8 @@
     0,
     1,
     2,
-    20,
-    21
+    22,
+    23
    ]
   },
   "_Arcade/_rmCores/rm U.N. Defense Force - Earth Joker (US-Japan, set 1).mra": {
@@ -1565,8 +3228,19 @@
     0,
     1,
     2,
-    28,
-    29
+    30,
+    31
+   ]
+  },
+  "_Arcade/_rmCores/rm U.N. Squadron (USA).mra": {
+   "hash": "04495597c36bd6480d0eaece4b40a26a",
+   "size": 3463,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm Ufo Robo Dangar (4-09-1987).mra": {
@@ -1576,8 +3250,41 @@
     0,
     1,
     2,
-    14,
-    15
+    16,
+    17
+   ]
+  },
+  "_Arcade/_rmCores/rm Varth - Operation Thunderstorm (World 920714).mra": {
+   "hash": "aa2f8a37d553a498da781374a9e0c9bd",
+   "size": 3851,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Warriors of Fate (World 921031).mra": {
+   "hash": "61701b2636eb1ef53011c47153d9a90f",
+   "size": 4456,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
+   ]
+  },
+  "_Arcade/_rmCores/rm Willow (World).mra": {
+   "hash": "b4bfa3f7efce49bfc49c0d8171a963a1",
+   "size": 4157,
+   "tags": [
+    0,
+    1,
+    2,
+    12,
+    13
    ]
   },
   "_Arcade/_rmCores/rm World Tennis.mra": {
@@ -1632,6 +3339,21 @@
     "rmburgertime_core"
    ]
   },
+  "_Arcade/cores/rmCPS1_20261226.rbf": {
+   "hash": "263a354aca3360928d8dcb661807cca3",
+   "size": 4332528,
+   "tags": [
+    0,
+    1,
+    3,
+    4,
+    12,
+    13
+   ],
+   "tangle": [
+    "rmcps1_core"
+   ]
+  },
   "_Arcade/cores/rmDarius_20261211.rbf": {
    "hash": "750fd629b8f284e7f04357028b7ddd03",
    "size": 4161992,
@@ -1640,8 +3362,8 @@
     1,
     3,
     4,
-    12,
-    13
+    14,
+    15
    ],
    "tangle": [
     "rmdarius_core"
@@ -1655,8 +3377,8 @@
     1,
     3,
     4,
-    14,
-    15
+    16,
+    17
    ],
    "tangle": [
     "rmgalivan_core"
@@ -1670,8 +3392,8 @@
     1,
     3,
     4,
-    16,
-    17
+    18,
+    19
    ],
    "tangle": [
     "rmkanekopandora_core"
@@ -1685,8 +3407,8 @@
     1,
     3,
     4,
-    18,
-    19
+    20,
+    21
    ],
    "tangle": [
     "rmnightslashers_core"
@@ -1700,8 +3422,8 @@
     1,
     3,
     4,
-    20,
-    21
+    22,
+    23
    ],
    "tangle": [
     "rmpowerspikes_core"
@@ -1715,8 +3437,8 @@
     1,
     3,
     4,
-    22,
-    23
+    24,
+    25
    ],
    "tangle": [
     "rmraiden_core"
@@ -1730,8 +3452,8 @@
     1,
     3,
     4,
-    24,
-    25
+    26,
+    27
    ],
    "tangle": [
     "rmseibubloodbros_core"
@@ -1745,8 +3467,8 @@
     1,
     3,
     4,
-    26,
-    27
+    28,
+    29
    ],
    "tangle": [
     "rmseibucupsoccer_core"
@@ -1760,8 +3482,8 @@
     1,
     3,
     4,
-    28,
-    29
+    30,
+    31
    ],
    "tangle": [
     "rmtaitoasuka_core"
@@ -1775,8 +3497,8 @@
     1,
     3,
     4,
-    30,
-    31
+    32,
+    33
    ],
    "tangle": [
     "rmtattooassassins_core"
@@ -1789,8 +3511,8 @@
     1,
     3,
     7,
-    35,
-    36
+    37,
+    38
    ],
    "tangle": [
     "rmfmtownsiimx_core"
@@ -1803,9 +3525,9 @@
     1,
     3,
     6,
-    32,
-    33,
-    34
+    34,
+    35,
+    36
    ],
    "tangle": [
     "rmneogeo_core"
@@ -1838,6 +3560,18 @@
    ]
   },
   "_Arcade/_rmCores/_alternatives/_Darius": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm 1941 - Counter Attack": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Adventure Quiz Capcom World 2": {
    "tags": [
     0,
     1
@@ -1897,6 +3631,24 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Cadillacs and Dinosaurs": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Captain Commando": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Carrier Air Wing": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Cosmo Police Galivan": {
    "tags": [
     0,
@@ -1915,6 +3667,24 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Dynasty Wars": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Final Fight": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Ghouls'n Ghosts": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Heavy Unit": {
    "tags": [
     0,
@@ -1927,7 +3697,49 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Knights of the Round": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Magic Sword - Heroic Fantasy": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mega Man - The Power Battle": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mega Twins": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Mercs": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Minky Monkey": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Muscle Bomber Duo - Ultimate Team Battle": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Nemo": {
    "tags": [
     0,
     1
@@ -1957,7 +3769,19 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Quiz & Dragons - Capcom Quiz Game": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Raiden": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Saturday Night Slam Masters": {
    "tags": [
     0,
     1
@@ -1975,6 +3799,48 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II - The World Warrior": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Champion Edition": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Street Fighter II' - Hyper Fighting": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Strider": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The King of Dragons": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm The Punisher": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Three Wonders": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Turbo Force": {
    "tags": [
     0,
@@ -1987,7 +3853,31 @@
     1
    ]
   },
+  "_Arcade/_rmCores/_alternatives/_rm U.N. Squadron": {
+   "tags": [
+    0,
+    1
+   ]
+  },
   "_Arcade/_rmCores/_alternatives/_rm Ufo Robo Dangar": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Varth - Operation Thunderstorm": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Warriors of Fate": {
+   "tags": [
+    0,
+    1
+   ]
+  },
+  "_Arcade/_rmCores/_alternatives/_rm Willow": {
    "tags": [
     0,
     1
@@ -2022,38 +3912,40 @@
   "computer": 7,
   "computercores": 7,
   "console": 6,
-  "consolecd": 34,
+  "consolecd": 36,
   "consolecores": 6,
   "cores": 3,
-  "darius": 13,
-  "fmtownsiimx": 36,
-  "galivan": 15,
-  "kanekopandora": 17,
+  "cps1": 13,
+  "darius": 15,
+  "fmtownsiimx": 38,
+  "galivan": 17,
+  "kanekopandora": 19,
   "mra": 2,
-  "neogeo": 33,
-  "nightslashers": 19,
-  "powerspikes": 21,
-  "raiden": 23,
+  "neogeo": 35,
+  "nightslashers": 21,
+  "powerspikes": 23,
+  "raiden": 25,
   "rmboogiewings": 8,
   "rmburgertime": 10,
   "rmcores": 1,
-  "rmdarius": 12,
-  "rmfmtownsiimx": 35,
-  "rmgalivan": 14,
-  "rmkanekopandora": 16,
-  "rmneogeo": 32,
-  "rmnightslashers": 18,
-  "rmpowerspikes": 20,
-  "rmraiden": 22,
-  "rmseibubloodbros": 24,
-  "rmseibucupsoccer": 26,
-  "rmtaitoasuka": 28,
-  "rmtattooassassins": 30,
-  "seibubloodbros": 25,
-  "seibucupsoccer": 27,
-  "taitoasuka": 29,
-  "tattooassassins": 31
+  "rmcps1": 12,
+  "rmdarius": 14,
+  "rmfmtownsiimx": 37,
+  "rmgalivan": 16,
+  "rmkanekopandora": 18,
+  "rmneogeo": 34,
+  "rmnightslashers": 20,
+  "rmpowerspikes": 22,
+  "rmraiden": 24,
+  "rmseibubloodbros": 26,
+  "rmseibucupsoccer": 28,
+  "rmtaitoasuka": 30,
+  "rmtattooassassins": 32,
+  "seibubloodbros": 27,
+  "seibucupsoccer": 29,
+  "taitoasuka": 31,
+  "tattooassassins": 33
  },
- "timestamp": 1798242049,
+ "timestamp": 1798326674,
  "v": 1
 }
