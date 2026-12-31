@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="A,B,X,Start" names="Fire,Jump,Weapon Change,-,-,-,Start,Coin,Pause,Service,Test"/>
+  <buttons default="A,B,X,Start" names="Fire,Jump,Weapon Change,-,-,-,Start,Coin,Pause"/>
 
   <switches default="FF,FE,FF">
     <dip bits="5,6" ids="?,1; Common,2; Individual,2; Common" name="Coin slots"/>

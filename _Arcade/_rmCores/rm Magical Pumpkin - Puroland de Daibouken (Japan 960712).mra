@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="A,B,X,Start" names="Kitty,Keroppi,Badtz-Maru,-,-,-,Start,Coin,Pause,Service,Test"/>
+  <buttons default="A,B,X,Start" names="Kitty,Keroppi,Badtz-Maru,-,-,-,Start,Coin,Pause"/>
 
   <switches default="BE,FB,FF">
     <dip bits="0,1" ids="4C/1C,3C/1C,1C/1C,2C/1C" name="Coinage"/>

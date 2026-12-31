@@ -1,0 +1,88 @@
+<misterromdescription>
+  <name>Forgotten Worlds (World, newer)</name>
+  <setname>forgottn</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1988</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,L,R,Start" names="Shot,Rotate Left,Rotate Right,-,-,-,Start,Coin,Pause"/>
+
+  <switches default="FF,FC,FF">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="7" ids="On,Off" name="Flip Screen"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="14" ids="On,Off" name="Service Mode"/>
+    <dip bits="15" ids="On,Off" name="Freeze"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars and 14 not used -->
+    <part>FF 00 00 FF FF FF FF 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 05 0A 06 00 80 00 00 00 80 00 00</part>
+    <part>00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 7F 00 00 02 00 00 00 00 00 00 00 FF FF 01 00</part>
+    <part>10 01 00 00 00 00 00 00 FF FF 01 00 04 01 00 00 00 00 00 00 FF FF 01 00 08 01 00 00 00 00 00 00</part>
+    <part>FF FF 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="forgottn.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="lw40.12f" crc="73e920b7" map="01"/>
+      <part name="lw41.12h" crc="58210b9e" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="lw42.13f" crc="bea45994" map="01"/>
+      <part name="lw43.13h" crc="539b2339" map="10"/>
+    </interleave>
+    <interleave output="16"><part name="lw-07.10g" crc="fd252a26" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="lw_2.2b" crc="4bd75fee" map="00000001"/>
+      <part name="lw_1.2a" crc="65f41485" map="00000010"/>
+      <part name="lw-08.9b" crc="25a8e43c" offset="0x0" length="0x40000" map="00002100"/>
+      <part name="lw_18.5e" crc="b4b6241b" map="00010000"/>
+      <part name="lw_17.5c" crc="c5eea115" map="00100000"/>
+      <part name="lw_30.8h" crc="b385954e" map="01000000"/>
+      <part name="lw_29.8f" crc="7bda1ac6" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="lw_4.3b" crc="50cf757f" map="00000001"/>
+      <part name="lw_3.3a" crc="c03ef278" map="00000010"/>
+      <part name="lw-08.9b" crc="25a8e43c" offset="0x40000" length="0x40000" map="00002100"/>
+      <part name="lw_20.7e" crc="df1a3665" map="00010000"/>
+      <part name="lw_19.7c" crc="15af8440" map="00100000"/>
+      <part name="lw_32.9h" crc="30967a15" map="01000000"/>
+      <part name="lw_31.9f" crc="c49d37fb" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="lw-02.6b" crc="43e6c5c8" offset="0x0" length="0x40000" map="00000021"/>
+      <part name="lw_14.10b" crc="82862cce" map="00000100"/>
+      <part name="lw_13.10a" crc="b81c0e96" map="00001000"/>
+      <part name="lw-06.9d" crc="5b9edffc" offset="0x0" length="0x40000" map="00210000"/>
+      <part name="lw_26.10e" crc="57bcd032" map="01000000"/>
+      <part name="lw_25.10c" crc="bac91554" map="10000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="lw-02.6b" crc="43e6c5c8" offset="0x40000" length="0x40000" map="00000021"/>
+      <part name="lw_16.11b" crc="40b26554" map="00000100"/>
+      <part name="lw_15.11a" crc="1b7d2e07" map="00001000"/>
+      <part name="lw-06.9d" crc="5b9edffc" offset="0x40000" length="0x40000" map="00210000"/>
+      <part name="lw_28.11e" crc="a805ad30" map="01000000"/>
+      <part name="lw_27.11c" crc="103c1bd2" map="10000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="lw_37.13c" crc="59df2a63" offset="0x0" length="0x8000"/>
+    <part name="lw_37.13c" crc="59df2a63" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="lw-03u.12e" crc="807d051f"/>
+    <part name="lw-04u.13e" crc="e6cd098e"/>
+  </rom>
+</misterromdescription>

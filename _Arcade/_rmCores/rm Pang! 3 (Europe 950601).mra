@@ -1,0 +1,58 @@
+<misterromdescription>
+  <name>Pang! 3 (Europe 950601)</name>
+  <setname>pang3</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1995</year>
+  <manufacturer>Mitchell</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="A,Start" names="Shot,-,-,-,-,-,Start,Coin,Pause"/>
+
+  <switches default="B0,40,00">
+    <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,2C Start/1C Cont." name="Coinage"/>
+    <dip bits="4,6" ids="Easy 3,Easy 2,Easy 1,Normal,Hard 1,Hard 2,Hard 3,Hard 4" name="Game Level"/>
+    <dip bits="7,8" ids="30K 250K 1M 3M 7M,80K 500K 2M 5M 10M,250K 1M 3M 7M 15M,None" name="Extend"/>
+    <dip bits="9,10" ids="3,2,1,4" name="Lives"/>
+    <dip bits="11" ids="Off,On" name="Free Play"/>
+    <dip bits="12" ids="Off,On" name="Flip Screen"/>
+    <dip bits="13" ids="Off,On" name="Demo Sounds"/>
+    <dip bits="14" ids="Off,On" name="Continue"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars, 7 not used, the board of Pang! 3, 6 reserved and 128 bytes with the layout of its EEPROM -->
+    <part>32 00 00 00 02 04 06 26 28 2A 2C 2E 30 02 04 08 30 30 FF FF FF 01 0C 00 00 00 01 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 0F 00 00 00 00 00 00 00 FF FF 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 02 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 06 3C 3B 02</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="pang3.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16"><part name="pa3e_17a.11l" crc="a213fa80" map="12"/></interleave>
+    <interleave output="16"><part name="pa3e_16a.10l" crc="7169ea67" map="12"/></interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="pa3-01m.2c" crc="068a152c" offset="0x0" length="0x100000" map="00000021"/>
+      <part name="pa3-07m.2f" crc="3a4a619d" offset="0x0" length="0x100000" map="00002100"/>
+      <part name="pa3-01m.2c" crc="068a152c" offset="0x100000" length="0x100000" map="00210000"/>
+      <part name="pa3-07m.2f" crc="3a4a619d" offset="0x100000" length="0x100000" map="21000000"/>
+    </interleave>
+    <part repeat="0x400000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="pa3_11.11f" crc="cb1423a2" offset="0x0" length="0x8000"/>
+    <part repeat="0x8000">FF</part>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="pa3_05.10d" crc="73a10d5d"/>
+    <part name="pa3_06.11d" crc="affa4f82"/>
+  </rom>
+</misterromdescription>

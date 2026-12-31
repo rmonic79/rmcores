@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause"/>
 
   <switches default="FF,FF,FF">
     <dip bits="6" ids="Upright 2 Players,Upright 1 Player" name="Cabinet"/>

@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause,Service,Test"/>
+  <buttons default="A,B,Start" names="Attack,Jump,-,-,-,-,Start,Coin,Pause"/>
 
   <switches default="FF,F7,FF">
     <dip bits="0,3" ids="?,?,?,?,?,Level 6,Level 5 (2nd half),Level 5 (1st half),Level 4 (2nd half),Level 4 (1st half),Level 3 (2nd half),Level 3 (1st half),Level 2 (2nd half),Level 2 (1st half),Level 1 (2nd half),Level 1 (1st half)" name="Starting Level"/>

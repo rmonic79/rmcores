@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="A,B,X,Start" names="Attack,Jump,Pin,-,-,-,Start,Coin,Pause,Service,Test"/>
+  <buttons default="A,B,X,Start" names="Attack,Jump,Pin,-,-,-,Start,Coin,Pause"/>
 
   <switches default="00,00,08">
     <dip bits="0,3" ids="1C/1C,1C/2C,1C/3C,1C/4C,1C/6C,2C/1C,3C/1C,4C/1C,Free Play,2C Start" name="Coinage"/>

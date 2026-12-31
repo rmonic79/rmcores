@@ -1,0 +1,82 @@
+<misterromdescription>
+  <name>Street Fighter II - The World Warrior (World 910228)</name>
+  <setname>sf2ee</setname>
+  <rbf>rmCPS1</rbf>
+  <year>1991</year>
+  <manufacturer>Capcom</manufacturer>
+  <rotation>horizontal</rotation>
+  <resolution>15kHz</resolution>
+  <buttons default="X,Y,R,A,B,L,Start" names="LP,MP,HP,LK,MK,HK,Start,Coin,Pause"/>
+
+  <switches default="FF,FC,9F">
+    <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
+    <dip bits="3,5" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin B"/>
+    <dip bits="6" ids="On,Off" name="2 Coins to Start; 1 to Continue"/>
+    <dip bits="8,10" ids="7 (Hardest),6,5,4,3 (Normal),2,1,0 (Easiest)" name="Difficulty"/>
+    <dip bits="18" ids="On,Off" name="Free Play"/>
+    <dip bits="19" ids="On,Off" name="Freeze"/>
+    <dip bits="20" ids="On,Off" name="Flip Screen"/>
+    <dip bits="21" ids="On,Off" name="Demo Sounds"/>
+    <dip bits="22" ids="Yes,No" name="Allow Continue"/>
+    <dip bits="23" ids="Test,Game" name="Game Mode"/>
+  </switches>
+
+  <rom index="1">
+    <!-- the board: CPS-B registers and B-board PAL (256 bytes), then the picture's turn, the stars, 7 not used, the address of the CPS-B registers and 6 reserved -->
+    <part>10 08 04 FF FF FF FF 1C 1A 18 16 14 12 10 08 02 00 00 3C FF FF 06 0A 01 00 80 00 00 00 80 00 00</part>
+    <part>00 80 00 00 00 00 00 00 01 00 00 00 00 00 00 00 FF 7F 00 00 01 01 00 00 00 80 00 00 FF FF 00 00</part>
+    <part>01 02 00 00 00 00 01 00 FF 1F 01 00 08 02 00 00 00 20 00 00 FF 3F 00 00 02 02 00 00 00 40 00 00</part>
+    <part>FF 4F 00 00 04 02 00 00 00 50 00 00 FF 7F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</part>
+    <part>00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00</part>
+  </rom>
+  <rom index="0" zip="sf2.zip|sf2ee.zip" md5="None">
+    <!-- prg: 0x000000, 0x400000 bytes -->
+    <interleave output="16">
+      <part name="sf2e_30e.11e" crc="f37cd088" map="01"/>
+      <part name="sf2e_37e.11f" crc="c39468e6" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="sf2e_31e.12e" crc="7c4771b4" map="01"/>
+      <part name="sf2e_38e.12f" crc="a4bd0cd9" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="sf2e_28e.9e" crc="e3b95625" map="01"/>
+      <part name="sf2e_35e.9f" crc="3648769a" map="10"/>
+    </interleave>
+    <interleave output="16">
+      <part name="sf2_29b.10e" crc="bb4af315" map="01"/>
+      <part name="sf2_36b.10f" crc="c02a13eb" map="10"/>
+    </interleave>
+    <part repeat="0x300000">FF</part>
+    <!-- gfx: 0x400000, 0x800000 bytes -->
+    <interleave output="64">
+      <part name="sf2-5m.4a" crc="22c9cc8e" map="00000021"/>
+      <part name="sf2-7m.6a" crc="57213be8" map="00002100"/>
+      <part name="sf2-1m.3a" crc="ba529b4f" map="00210000"/>
+      <part name="sf2-3m.5a" crc="4b1b33a8" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="sf2-6m.4c" crc="2c7e2229" map="00000021"/>
+      <part name="sf2-8m.6c" crc="b5548f17" map="00002100"/>
+      <part name="sf2-2m.3c" crc="14b84312" map="00210000"/>
+      <part name="sf2-4m.5c" crc="5e9cd89a" map="21000000"/>
+    </interleave>
+    <interleave output="64">
+      <part name="sf2-13m.4d" crc="994bfa58" map="00000021"/>
+      <part name="sf2-15m.6d" crc="3e66ad9d" map="00002100"/>
+      <part name="sf2-9m.3d" crc="c1befaa8" map="00210000"/>
+      <part name="sf2-11m.5d" crc="0627c831" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <!-- sound_z80: 0xC00000, 0x10000 bytes -->
+    <part name="sf2_9.12a" crc="a4823a1b" offset="0x0" length="0x8000"/>
+    <part name="sf2_9.12a" crc="a4823a1b" offset="0x8000" length="0x8000"/>
+    <!-- oki: 0xC10000, 0x40000 bytes -->
+    <part name="sf2_18.11c" crc="7f162009"/>
+    <part name="sf2_19.12c" crc="beade53f"/>
+  </rom>
+</misterromdescription>

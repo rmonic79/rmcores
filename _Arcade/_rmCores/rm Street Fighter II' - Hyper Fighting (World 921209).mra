@@ -6,7 +6,7 @@
   <manufacturer>Capcom</manufacturer>
   <rotation>horizontal</rotation>
   <resolution>15kHz</resolution>
-  <buttons default="X,Y,R,A,B,L,Start" names="LP,MP,HP,LK,MK,HK,Start,Coin,Pause,Service,Test"/>
+  <buttons default="X,Y,R,A,B,L,Start" names="LP,MP,HP,LK,MK,HK,Start,Coin,Pause"/>
 
   <switches default="FF,FC,9F">
     <dip bits="0,2" ids="4C/1C,3C/1C,2C/1C,1C/6C,1C/4C,1C/3C,1C/2C,1C/1C" name="Coin A"/>
